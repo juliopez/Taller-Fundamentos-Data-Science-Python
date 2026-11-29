@@ -1,0 +1,3 @@
+# Auditoría v0.13
+
+Cotejo de transcripción.txt del ZIP original, 00:00–11:53, contra 14 fichas. Se añadieron precisiones a las 14 fichas, preservando las 21 demostraciones. Normalizaciones: Cabecinos→K vecinos; supaajuste→subajuste; Knifebase→Naive Bayes; PSA→PCA. Se distinguen ejemplos narrados de datos simulados y se matizan afirmaciones sobre generalización, independencia, PCA y AlphaGo. La transcripción tiene frases truncadas; no se certifica cotejo auditivo. Sintaxis JS válida. Pruebas DOM simulado de v0.12: 35/35, no equivalen a navegador. Acceso público desde entorno de prueba bloqueado por DNS; validación visual pendiente.
