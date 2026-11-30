@@ -97,7 +97,7 @@ Esta matriz consolida los requisitos anteriores, los acuerdos de regresión y lo
 | ID | Dimensión | Control y evidencia esperada |
 |---|---|---|
 | T01 | Cobertura | Cotejar INVENTARIO y TRAZABILIDAD con la fuente original disponible; registrar concepto→apartado. Si falta fuente, marcar pendiente, no declarar cobertura total. |
-| T02 | Caso | Un caso conductor realista, datos suficientes, unidades, etiquetas y origen sintético explícito si aplica. |
+| T02 | Caso | Un caso conductor realista, datos suficientes, unidades, etiquetas y origen sintético explícito si aplica. En cada variante explicitar la continuidad de la tarea, qué predictor cambia y qué variable objetivo permanece; justificar cualquier cambio de objetivo. |
 | T03 | Pregunta y respuesta | Resultado inicial verificable, coherente con datos y parámetros; distinguir ejemplo fijado de modelo entrenado. |
 | T04 | Definición | Paradigma, tarea, entradas, salidas, objetivo, diferencias respecto de modelos próximos. |
 | T05 | Mecanismo | Secuencia de ajuste y predicción o cálculo sin entrenamiento; explicar qué ocurre y por qué. |
@@ -106,7 +106,7 @@ Esta matriz consolida los requisitos anteriores, los acuerdos de regresión y lo
 | T08 | Conceptos | Definiciones contextualizadas; conservar todos los conceptos narrados aunque se sustituya el ejemplo. |
 | T09 | Matemática | Ecuaciones centrales separadas, KaTeX, símbolos, índices, sumatorias, unidades, interpretación; no duplicar fundamento. |
 | T10 | Cálculos | Recalcular independientemente ejemplos, redondeo, coherencia de tablas, probabilidades y condiciones de validez. |
-| T11 | Decisiones | Separar parámetros aprendidos, hiperparámetros, decisiones de diseño y de inferencia; efectos y aplicabilidad. |
+| T11 | Decisiones | Separar parámetros aprendidos, hiperparámetros, decisiones de diseño y de inferencia mediante viñetas HTML (ul/li), con etiquetas destacadas; explicar efectos y aplicabilidad. |
 | T12 | Limitaciones | Supuestos, fallos, diagnóstico y mitigación; distinguir ajuste de generalización y asociación de causalidad cuando aplique. |
 | T13 | Redacción | Español disciplinar, títulos informativos, secuencia simple→compleja; sin referencias editoriales ni a narración, sin redundancias. |
 | U01 | Presentación | Mismos tokens, jerarquía h3/h4/h5, márgenes, tipografía, paneles, listas y tablas; no estilos particulares innecesarios. |
@@ -137,3 +137,8 @@ Antes de entregar, completar los 29 controles con estado VERIFICADO, INCUMPLE, P
 
 ## 12. Autocontrol Naive Bayes — 30 noviembre
 Implementación 8c74d5e y ajuste de posteriores. T01 PENDIENTE: INVENTARIO y TRAZABILIDAD cotejados (actualización, frecuencias, gratis/urgente/premio, independencia condicional), transcripción original no reabierta. T02–T13 VERIFICADO por inspección de contenido y cálculos: Bernoulli 0,99337748; Gaussian 0,83125317; Multinomial 0,559513; Categorical 0,722581; Complement puntuaciones 2,464287 y 1,819636. U01 PENDIENTE estilos computados; U02–U06 PENDIENTE navegador, mecanismo común de scroll conservado y accesos no modificados; U07–U10 PENDIENTE pruebas responsive, accesibilidad, KaTeX e integración real. V01 VERIFICADO reemplazo delimitado a ficha; V02 PENDIENTE auditoría HTML/IDs/21 destinos completa (JS sintácticamente válido, 14 detalles); V03–V04 PENDIENTE navegador y despliegue; V05 VERIFICADO segunda lectura y comprobación numérica, estados registrados; V06 VERIFICADO entrega de URL y pendientes, aprobación académica pendiente. No se certifica homologación integral ni se modifica laboratorio.
+
+## 12. Continuidad del caso y presentación de parámetros
+- T02/T06: cada transición a una variante debe indicar explícitamente qué cambia en los predictores, representación o salida y qué permanece del caso. No presentar un predictor categórico como si fuera una nueva variable objetivo. Si se simplifica a un predictor, declararlo.
+- T11/U01: la sección Parámetros y decisiones de modelado utiliza viñetas, una por categoría pertinente, con etiqueta destacada y explicación de efectos. No agrupar categorías en un párrafo continuo. Verificar estructura HTML en la segunda revisión.
+- Aplicado a Naive Bayes: tipo de adjunto como predictor de spam/legítimo; parámetros en cuatro viñetas. Recalculadas posteriores Multinomial, Gaussian y Categorical; sintaxis JS válida. Prueba visual y despliegue pendientes. Revisar impacto en fichas anteriores cuando se autorice su ajuste.
