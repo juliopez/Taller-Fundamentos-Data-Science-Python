@@ -53,3 +53,6 @@ Estado inicial: 0/21 certificados bajo este estándar. La referencia no queda ex
 
 ## Ampliación aprobada 30 noviembre
 Caso realista breve con datos identificados como sintéticos, pregunta y respuesta verificable, definición narrativa, conceptos coherentes con el caso, parámetros e hiperparámetros diferenciados, limitaciones y diagnóstico. Vincular teoría con laboratorio y explicar dimensionalidad. En 3D exigir aprendizaje efectivo cuando corresponda, residuos, métricas, cámara y alternativa accesible.
+
+## Presentación matemática — 30 noviembre
+Las ecuaciones centrales se presentan en bloques independientes KaTeX, con explicación previa, definición de símbolos e índices, límites explícitos de sumatorias e interpretación posterior. Evitar concentrar varias ecuaciones centrales en un párrafo. Distinguir función de pérdida y objetivo de optimización.
