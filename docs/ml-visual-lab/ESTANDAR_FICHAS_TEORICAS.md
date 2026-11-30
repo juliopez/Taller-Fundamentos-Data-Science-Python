@@ -104,8 +104,8 @@ Esta matriz consolida los requisitos anteriores, los acuerdos de regresión y lo
 | T05 | Mecanismo | Secuencia de ajuste y predicción o cálculo sin entrenamiento; explicar qué ocurre y por qué. |
 | T06 | Generalización | Identificar variantes relevantes antes de escribir; desarrollar cambios en entradas, salidas, parámetros, ajuste, decisión y supuestos; ejemplo por variante cuando pertinente. |
 | T07 | Dimensionalidad | Explicar número de variables, clases, parámetros y representación cuando corresponda; no confundir dimensiones. |
-| T08 | Conceptos | Definiciones contextualizadas; conservar todos los conceptos narrados aunque se sustituya el ejemplo. |
-| T09 | Matemática | Ecuaciones centrales separadas, KaTeX, símbolos, índices, sumatorias, unidades, interpretación; no duplicar fundamento. |
+| T08 | Conceptos | Definir conceptos, siglas e hiperparámetros antes de su primer uso; explicar secuencia de decisión con datos y conteos concretos antes de tecnicismos; conservar todos los conceptos narrados. |
+| T09 | Matemática | Ecuaciones centrales separadas, KaTeX; definir símbolos, índices, sumatorias, unidades y complejidad computacional (p. ej. O(nd)), interpretar su efecto contextual; no duplicar fundamento. |
 | T10 | Cálculos | Recalcular independientemente ejemplos, redondeo, coherencia de tablas, probabilidades y condiciones de validez. |
 | T11 | Decisiones | Separar parámetros aprendidos, hiperparámetros, decisiones de diseño y de inferencia mediante viñetas HTML (ul/li), con etiquetas destacadas; explicar efectos y aplicabilidad. |
 | T12 | Limitaciones | Supuestos, fallos, diagnóstico y mitigación; distinguir ajuste de generalización y asociación de causalidad cuando aplique. |
@@ -119,11 +119,11 @@ Esta matriz consolida los requisitos anteriores, los acuerdos de regresión y lo
 | U06 | Botones | Si hay varios destinos, igual ancho/alto, alineación, tipografía, margen y padding; comprobar estilos computados y apilado móvil. No crear botones a simuladores inexistentes. |
 | U07 | Responsive | Comprobar 320, 480, 768, 1440 y 1920 px; sin desbordamiento de página; scroll local para tablas y ecuaciones largas. |
 | U08 | Accesibilidad | Teclado, foco visible, orden lógico, aria-pressed, encabezados, contraste, objetivos táctiles ≥44 px y movimiento reducido; no declarar WCAG sin auditoría. |
-| U09 | Render matemático | Comprobar KaTeX efectivo en ambas vistas, sin errores ni TeX crudo cuando CDN disponible; fallback legible si falla. |
+| U09 | Render matemático | Comprobar KaTeX en atlas y explorador: raíces con radicando visible, fracciones, sumatorias, exponentes y subíndices completos; sin TeX crudo si CDN disponible; fallback legible. Aislar SVG matemáticos de estilos globales y fondos opacos, incluidos tokens.css. |
 | U10 | Integración | Preservar mapa, hash, búsqueda, comparador, actividades, ruta y enlaces a ficha; no cambiar inventario ni configuración Pages. |
 | V01 | Alcance | Diff limitado a ficha autorizada y componentes comunes autorizados; conservar otras fichas y motores; registrar excepción. |
 | V02 | Prueba estática | Sintaxis JS, HTML, IDs, destinos, inventario 14/21 y ausencia de encabezados editoriales en ficha intervenida. |
-| V03 | Prueba funcional | Ejecutar navegador real si disponible; verificar consola, selección, scroll, botones, fórmulas y tamaños; pruebas simuladas no equivalen a navegador. |
+| V03 | Prueba funcional | Ejecutar navegador real si disponible; verificar consola, selección, scroll, botones, tamaños y contenido íntegro de cada fórmula, en ambas vistas. Sintaxis y pruebas simuladas no acreditan renderizado. Registrar evidencia o bloqueo; no declarar resuelto un defecto visual sin confirmación. |
 | V04 | Despliegue | Registrar SHA y comprobar ejecución Pages correspondiente antes de revisar URL; si no se puede verificar, declarar pendiente, no aplicar parches por caché. |
 | V05 | Evidencia | Registrar por criterio estado, evidencia, limitación y acción; segunda pasada independiente del primer borrador; no marcar cumple sin evidencia. |
 | V06 | Entrega | Compartir URL pública, commit, cambios y pendientes; no pedir al responsable que haga controles técnicos rutinarios. Solicitar aprobación académica antes de siguiente ficha. |
@@ -159,3 +159,6 @@ Implementación 9a930fd. Segunda lectura del HTML publicado: síntesis intuitiva
 
 ## 16. Corrección de votación y raíces KNN
 T08: explicar la secuencia de decisión con conteos concretos antes de introducir terminología técnica; K=5, cuatro rock y un pop, mayoría 4>1. U09/V03: la primera exclusión SVG no resolvió el defecto observado por el responsable. Segunda inspección identificó regla adicional svg{background:var(--bg)} en styles/tokens.css; se aplica fondo transparente explícito a SVG KaTeX después de cargar tokens, sin alterar dimensiones propias del motor ni gráficos. Causa probable: fondo opaco sobre radicando. Pendiente confirmación visual real y despliegue; no declarar resuelto hasta comprobar. Sintaxis JS válida.
+
+## 17. Consolidación transversal de controles
+Las observaciones de KNN de las secciones 15–16 quedan integradas directamente en T08, T09, U09 y V03 de la matriz maestra, aplicables a todas las fichas posteriores. Mantener 30 controles; comprobarlos sobre el HTML final y registrar estados individuales antes de entregar. No confundir aprobación académica con evidencia técnica. No se cambia la aplicación en esta consolidación documental; confirmación visual de raíces aún no acreditada en navegador por el asistente.
