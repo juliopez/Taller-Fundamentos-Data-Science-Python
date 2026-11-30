@@ -27,3 +27,6 @@ Pendientes transversales: verificar KaTeX y regresiones de JavaScript en navegad
 
 ## Actualización 30 noviembre
 Regresión múltiple adelantada al bloque 1 (5 laboratorios; bloque 5 queda con 3). Implementación inicial SVG con rotación, 36 jornadas sintéticas, descenso de gradiente y consulta. Plotly, zoom, extensión a más predictores y verificación navegador pendientes. Total 21 sin cambios.
+
+## Prioridad vigente — 30 noviembre
+Por decisión del responsable, completar primero las fichas teóricas conforme a [ESTANDAR_FICHAS_TEORICAS.md](ESTANDAR_FICHAS_TEORICAS.md). Diferir revisión de visualizaciones, animaciones y laboratorios. No avanzar de ficha sin autorización expresa. Esta prioridad prevalece sobre el orden experimental anterior; no cambia el inventario ni los criterios de certificación.
