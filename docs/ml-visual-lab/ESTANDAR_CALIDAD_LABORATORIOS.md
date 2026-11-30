@@ -56,3 +56,6 @@ Caso realista breve con datos identificados como sintéticos, pregunta y respues
 
 ## Presentación matemática — 30 noviembre
 Las ecuaciones centrales se presentan en bloques independientes KaTeX, con explicación previa, definición de símbolos e índices, límites explícitos de sumatorias e interpretación posterior. Evitar concentrar varias ecuaciones centrales en un párrafo. Distinguir función de pérdida y objetivo de optimización.
+
+## Criterio editorial de títulos
+Los encabezados de las fichas deben identificar el contenido disciplinar dirigido al estudiante, sin referencias al proceso de elaboración, ampliación o revisión pedagógica del material. Aplicación inicial: regresión lineal y múltiple; extensión a otras fichas previa autorización.
