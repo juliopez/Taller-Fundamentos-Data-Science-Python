@@ -12,6 +12,7 @@ Completar primero las fichas teóricas. Diferir la revisión y modificación de 
 |---|---|
 | Caso de aplicación | Situación breve, concreta y comprensible; problema y datos suficientes. |
 | Pregunta y respuesta | Mostrar qué resuelve el modelo, con resultado verificable antes de tecnicismos. |
+| El modelo en palabras simples | Síntesis intuitiva después del caso y su respuesta, antes de la definición formal; lenguaje accesible, mismo caso, aprendizaje y predicción, frase final de esencia. |
 | Definición y funcionamiento | Identificar paradigma, tipo de tarea, entradas, salida, objetivo, mecanismo y predicción. |
 | Extensiones, variantes y generalización | Identificar explícitamente las generalizaciones relevantes del modelo desde su configuración básica; desarrollar su necesidad, funcionamiento, formalización, aprendizaje y predicción con el mismo caso conductor. |
 | Formalización | Desarrollar ecuaciones centrales por etapas, con símbolos, índices, límites e interpretación. |
@@ -109,6 +110,7 @@ Esta matriz consolida los requisitos anteriores, los acuerdos de regresión y lo
 | T11 | Decisiones | Separar parámetros aprendidos, hiperparámetros, decisiones de diseño y de inferencia mediante viñetas HTML (ul/li), con etiquetas destacadas; explicar efectos y aplicabilidad. |
 | T12 | Limitaciones | Supuestos, fallos, diagnóstico y mitigación; distinguir ajuste de generalización y asociación de causalidad cuando aplique. |
 | T13 | Redacción | Español disciplinar, títulos informativos, secuencia simple→compleja; sin referencias editoriales ni a narración, sin redundancias. |
+| T14 | Síntesis intuitiva | Panel común después del caso y antes de definición; lenguaje sin formación matemática, mismo caso, aprendizaje y predicción, 100–150 palabras orientativas, cierre En esencia; precisión conceptual. |
 | U01 | Presentación | Mismos tokens, jerarquía h3/h4/h5, márgenes, tipografía, paneles, listas y tablas; no estilos particulares innecesarios. |
 | U02 | Selección | Cada opción del mapa muestra título y contenido correctos, estado seleccionado único y foco en ficha; 14 opciones conservadas. |
 | U03 | Desplazamiento | Cada selección lleva al inicio de la ficha; verificar cambio entre fichas largas, repetición de selección, teclado y movimiento reducido. |
@@ -127,7 +129,7 @@ Esta matriz consolida los requisitos anteriores, los acuerdos de regresión y lo
 | V06 | Entrega | Compartir URL pública, commit, cambios y pendientes; no pedir al responsable que haga controles técnicos rutinarios. Solicitar aprobación académica antes de siguiente ficha. |
 
 ### Puerta de entrega
-Antes de entregar, completar los 29 controles con estado VERIFICADO, INCUMPLE, PENDIENTE DE EVIDENCIA o NO APLICA (justificado). Resolver incumplimientos dentro del alcance antes de presentar; si un bloqueo impide probar, indicar exactamente qué falta y no afirmar homologación completa. Separar revisión académica, estática, funcional y despliegue. No utilizar la aprobación del responsable como sustituto de las pruebas técnicas. La segunda revisión debe contrastar el HTML final y el diff con esta matriz, no solo el borrador. Cualquier nueva observación transversal se incorpora a la matriz y se revisa su impacto sobre fichas ya intervenidas; aplicar correcciones comunes autorizadas una sola vez. No avanzar de ficha sin autorización.
+Antes de entregar, completar los 30 controles con estado VERIFICADO, INCUMPLE, PENDIENTE DE EVIDENCIA o NO APLICA (justificado). Resolver incumplimientos dentro del alcance antes de presentar; si un bloqueo impide probar, indicar exactamente qué falta y no afirmar homologación completa. Separar revisión académica, estática, funcional y despliegue. No utilizar la aprobación del responsable como sustituto de las pruebas técnicas. La segunda revisión debe contrastar el HTML final y el diff con esta matriz, no solo el borrador. Cualquier nueva observación transversal se incorpora a la matriz y se revisa su impacto sobre fichas ya intervenidas; aplicar correcciones comunes autorizadas una sola vez. No avanzar de ficha sin autorización.
 
 ### Fuentes de control
 - INVENTARIO.md y TRAZABILIDAD_V010.md: cobertura visual y narrativa; no sustituyen cotejo de la fuente original.
@@ -142,3 +144,6 @@ Implementación 8c74d5e y ajuste de posteriores. T01 PENDIENTE: INVENTARIO y TRA
 - T02/T06: cada transición a una variante debe indicar explícitamente qué cambia en los predictores, representación o salida y qué permanece del caso. No presentar un predictor categórico como si fuera una nueva variable objetivo. Si se simplifica a un predictor, declararlo.
 - T11/U01: la sección Parámetros y decisiones de modelado utiliza viñetas, una por categoría pertinente, con etiqueta destacada y explicación de efectos. No agrupar categorías en un párrafo continuo. Verificar estructura HTML en la segunda revisión.
 - Aplicado a Naive Bayes: tipo de adjunto como predictor de spam/legítimo; parámetros en cuatro viñetas. Recalculadas posteriores Multinomial, Gaussian y Categorical; sintaxis JS válida. Prueba visual y despliegue pendientes. Revisar impacto en fichas anteriores cuando se autorice su ajuste.
+
+## 13. Síntesis intuitiva obligatoria
+Todas las fichas incluyen «El modelo en palabras simples» inmediatamente después del caso, pregunta y respuesta y antes de la definición formal. Usar un panel común con las clases math-panel intuitive-summary, encabezado h4, explicación y cierre destacado «En esencia:». Extensión orientativa 100–150 palabras; lenguaje accesible a estudiantes de primer año sin formación matemática, sin fórmulas ni tecnicismos sin explicar. Mantener el caso conductor y explicar cómo aprende (si corresponde), cómo predice o qué resuelve, sin prometer certeza ni introducir errores. No sustituye la definición formal. Añadir control T14 a la matriz: verificar presencia, posición, accesibilidad lingüística, fidelidad conceptual, continuidad, extensión orientativa y cierre; U01 verifica identidad visual común. La puerta de entrega comprende ahora 30 controles. Aplicado retroactivamente a regresión lineal y múltiple, logística y Naive Bayes; sintaxis JS y presencia de tres paneles comprobadas. Renderizado real y despliegue pendientes. No se modifican laboratorios ni visualizaciones.
