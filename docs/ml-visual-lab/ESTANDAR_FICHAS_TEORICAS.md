@@ -13,7 +13,7 @@ Completar primero las fichas teóricas. Diferir la revisión y modificación de 
 | Caso de aplicación | Situación breve, concreta y comprensible; problema y datos suficientes. |
 | Pregunta y respuesta | Mostrar qué resuelve el modelo, con resultado verificable antes de tecnicismos. |
 | Definición y funcionamiento | Identificar paradigma, tipo de tarea, entradas, salida, objetivo, mecanismo y predicción. |
-| Extensiones o variantes | Introducirlas cuando exista una necesidad en el caso; explicar qué cambia y qué permanece. |
+| Extensiones, variantes y generalización | Identificar explícitamente las generalizaciones relevantes del modelo desde su configuración básica; desarrollar su necesidad, funcionamiento, formalización, aprendizaje y predicción con el mismo caso conductor. |
 | Formalización | Desarrollar ecuaciones centrales por etapas, con símbolos, índices, límites e interpretación. |
 | Conceptos clave | Definir vocabulario en el contexto del mismo caso. |
 | Características y funcionamiento del modelo | Profundizar con ejemplos calculados, decisiones y diferencias relevantes, sin duplicar párrafos. |
@@ -52,6 +52,7 @@ La secuencia es una referencia adaptable, no una plantilla rígida. No inventar 
 - [ ] Caso breve, pregunta y respuesta comprobable.
 - [ ] Definición del paradigma, tarea, entradas y salida.
 - [ ] Mecanismo explicado con secuencia natural y variantes pertinentes.
+- [ ] Generalizaciones relevantes identificadas y desarrolladas, no solo enumeradas; explicar qué cambia en entradas, salidas, parámetros, ecuaciones, aprendizaje y decisión, según corresponda. Si no aplica, justificarlo en la documentación de revisión.
 - [ ] Ejemplos coherentes con el caso y cálculos verificados.
 - [ ] Ecuaciones centrales separadas y símbolos definidos.
 - [ ] Parámetros, hiperparámetros y decisiones diferenciados.
@@ -77,3 +78,8 @@ Pendientes diferidos: coherencia de datos teoría/laboratorio, Plotly y zoom, m�
 - 437abb9: dimensiones de botones, confirmadas posteriormente por el usuario.
 
 Documentos relacionados: [Estándar de laboratorios](ESTANDAR_CALIDAD_LABORATORIOS.md), [Plan de homologación](PLAN_HOMOLOGACION_V20.md), [Auditoría del bloque 1](AUDITORIA_BLOQUE_1.md).
+
+## 8. Generalización del modelo — ampliación del 30 de noviembre
+Criterio obligatorio para cada ficha: partir de la configuración más sencilla e identificar las extensiones relevantes antes de redactar. No limitarse a nombrarlas. Mantener el caso conductor y explicar necesidad, mecanismo, ecuaciones, parámetros, ajuste, predicción y limitaciones específicas cuando corresponda. Verificar ejemplos numéricos. Distinguir dimensiones de generalización: número de predictores, clases de salida, estructura del modelo u otras pertinentes; no confundirlas ni inventar variantes. Registrar las extensiones adicionales a la fuente original como ampliaciones académicas en la documentación, no en los encabezados de la ficha.
+
+Referencias concretas: regresión lineal simple → múltiple → p predictores (recta, plano, hiperplano); regresión logística binaria → multinomial (Softmax, pérdida multiclase y decisión por máxima probabilidad) y ordinal (categorías ordenadas), además de múltiples predictores. La analogía es pedagógica, no matemática. La ficha logística se actualizó en d8d1cda; cálculos binario y Softmax verificados, renderizado pendiente. No avanzar a otra ficha sin autorización.
