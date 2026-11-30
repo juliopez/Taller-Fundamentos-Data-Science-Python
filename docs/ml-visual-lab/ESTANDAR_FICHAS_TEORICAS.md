@@ -90,3 +90,47 @@ Versión completa publicada en d78cabc (30 noviembre). Se añadió tabla sintét
 
 ## 10. Navegación común obligatoria — 30 noviembre
 El responsable exige el mismo comportamiento de navegación en todas las fichas. Se elimina la condición exclusiva de regresión lineal del manejador de selección del mapa. Las 14 opciones comparten desplazamiento automático al inicio de #focus tras elegir la ficha. Prueba aislada del manejador: 14 opciones seleccionadas, 14 llamadas a scrollIntoView; sintaxis JS válida. Pendiente prueba visual en navegador tras despliegue. No se modifica contenido de otras fichas ni laboratorios.
+
+## 11. Matriz maestra de autocontrol — obligatoria para las 14 fichas
+Esta matriz consolida los requisitos anteriores, los acuerdos de regresión y los requisitos de interfaz de PLAN_MAESTRO_UX_UI, DISENO_V11–V19, AUDITORIA_FORMULAS y AUDITORIA_V20. Prevalece sobre listas abreviadas. Los requisitos de visualizaciones y motores quedan diferidos; se comprueba únicamente que sus accesos existentes se preservan. No es necesario solicitar aprobación separada para aplicar un requisito ya acordado dentro de la ficha autorizada.
+
+| ID | Dimensión | Control y evidencia esperada |
+|---|---|---|
+| T01 | Cobertura | Cotejar INVENTARIO y TRAZABILIDAD con la fuente original disponible; registrar concepto→apartado. Si falta fuente, marcar pendiente, no declarar cobertura total. |
+| T02 | Caso | Un caso conductor realista, datos suficientes, unidades, etiquetas y origen sintético explícito si aplica. |
+| T03 | Pregunta y respuesta | Resultado inicial verificable, coherente con datos y parámetros; distinguir ejemplo fijado de modelo entrenado. |
+| T04 | Definición | Paradigma, tarea, entradas, salidas, objetivo, diferencias respecto de modelos próximos. |
+| T05 | Mecanismo | Secuencia de ajuste y predicción o cálculo sin entrenamiento; explicar qué ocurre y por qué. |
+| T06 | Generalización | Identificar variantes relevantes antes de escribir; desarrollar cambios en entradas, salidas, parámetros, ajuste, decisión y supuestos; ejemplo por variante cuando pertinente. |
+| T07 | Dimensionalidad | Explicar número de variables, clases, parámetros y representación cuando corresponda; no confundir dimensiones. |
+| T08 | Conceptos | Definiciones contextualizadas; conservar todos los conceptos narrados aunque se sustituya el ejemplo. |
+| T09 | Matemática | Ecuaciones centrales separadas, KaTeX, símbolos, índices, sumatorias, unidades, interpretación; no duplicar fundamento. |
+| T10 | Cálculos | Recalcular independientemente ejemplos, redondeo, coherencia de tablas, probabilidades y condiciones de validez. |
+| T11 | Decisiones | Separar parámetros aprendidos, hiperparámetros, decisiones de diseño y de inferencia; efectos y aplicabilidad. |
+| T12 | Limitaciones | Supuestos, fallos, diagnóstico y mitigación; distinguir ajuste de generalización y asociación de causalidad cuando aplique. |
+| T13 | Redacción | Español disciplinar, títulos informativos, secuencia simple→compleja; sin referencias editoriales ni a narración, sin redundancias. |
+| U01 | Presentación | Mismos tokens, jerarquía h3/h4/h5, márgenes, tipografía, paneles, listas y tablas; no estilos particulares innecesarios. |
+| U02 | Selección | Cada opción del mapa muestra título y contenido correctos, estado seleccionado único y foco en ficha; 14 opciones conservadas. |
+| U03 | Desplazamiento | Cada selección lleva al inicio de la ficha; verificar cambio entre fichas largas, repetición de selección, teclado y movimiento reducido. |
+| U04 | Paridad de vistas | Atlas y explorador muestran el mismo contenido fuente; fórmulas y tablas no se pierden al clonar; búsqueda sin acentos y enlaces existentes preservados. |
+| U05 | Acceso a laboratorio | Botones existentes visibles solo si corresponde, texto claro y destino correcto; acceso en una interacción. No crear ni modificar motores en fase teórica. |
+| U06 | Botones | Si hay varios destinos, igual ancho/alto, alineación, tipografía, margen y padding; comprobar estilos computados y apilado móvil. No crear botones a simuladores inexistentes. |
+| U07 | Responsive | Comprobar 320, 480, 768, 1440 y 1920 px; sin desbordamiento de página; scroll local para tablas y ecuaciones largas. |
+| U08 | Accesibilidad | Teclado, foco visible, orden lógico, aria-pressed, encabezados, contraste, objetivos táctiles ≥44 px y movimiento reducido; no declarar WCAG sin auditoría. |
+| U09 | Render matemático | Comprobar KaTeX efectivo en ambas vistas, sin errores ni TeX crudo cuando CDN disponible; fallback legible si falla. |
+| U10 | Integración | Preservar mapa, hash, búsqueda, comparador, actividades, ruta y enlaces a ficha; no cambiar inventario ni configuración Pages. |
+| V01 | Alcance | Diff limitado a ficha autorizada y componentes comunes autorizados; conservar otras fichas y motores; registrar excepción. |
+| V02 | Prueba estática | Sintaxis JS, HTML, IDs, destinos, inventario 14/21 y ausencia de encabezados editoriales en ficha intervenida. |
+| V03 | Prueba funcional | Ejecutar navegador real si disponible; verificar consola, selección, scroll, botones, fórmulas y tamaños; pruebas simuladas no equivalen a navegador. |
+| V04 | Despliegue | Registrar SHA y comprobar ejecución Pages correspondiente antes de revisar URL; si no se puede verificar, declarar pendiente, no aplicar parches por caché. |
+| V05 | Evidencia | Registrar por criterio estado, evidencia, limitación y acción; segunda pasada independiente del primer borrador; no marcar cumple sin evidencia. |
+| V06 | Entrega | Compartir URL pública, commit, cambios y pendientes; no pedir al responsable que haga controles técnicos rutinarios. Solicitar aprobación académica antes de siguiente ficha. |
+
+### Puerta de entrega
+Antes de entregar, completar los 29 controles con estado VERIFICADO, INCUMPLE, PENDIENTE DE EVIDENCIA o NO APLICA (justificado). Resolver incumplimientos dentro del alcance antes de presentar; si un bloqueo impide probar, indicar exactamente qué falta y no afirmar homologación completa. Separar revisión académica, estática, funcional y despliegue. No utilizar la aprobación del responsable como sustituto de las pruebas técnicas. La segunda revisión debe contrastar el HTML final y el diff con esta matriz, no solo el borrador. Cualquier nueva observación transversal se incorpora a la matriz y se revisa su impacto sobre fichas ya intervenidas; aplicar correcciones comunes autorizadas una sola vez. No avanzar de ficha sin autorización.
+
+### Fuentes de control
+- INVENTARIO.md y TRAZABILIDAD_V010.md: cobertura visual y narrativa; no sustituyen cotejo de la fuente original.
+- PLAN_MAESTRO_UX_UI.md, DISENO_V11.md, DISENO_V12.md, DISENO_V13.md, DISENO_V14.md, DISENO_V16.md, DISENO_V17.md, DISENO_V18.md y DISENO_V19.md: diseño, navegación, fórmulas, accesibilidad e integraciones.
+- AUDITORIA_FORMULAS.md y AUDITORIA_V20.md: pruebas y bloqueantes; v2.0 sigue NO-GO.
+- ESTANDAR_CALIDAD_LABORATORIOS.md y PLAN_HOMOLOGACION_V20.md: alcance diferido.
