@@ -35,7 +35,7 @@ La secuencia es una referencia adaptable, no una plantilla rígida. No inventar 
 - Parámetros e hiperparámetros: qué se aprende, qué se configura, cómo afecta el resultado y cuándo aplica. No confundir tasa de aprendizaje con coeficientes.
 - Limitaciones concretas y diagnóstico: linealidad/residuos, atípicos/influencia, extrapolación/rango, variables omitidas, multicolinealidad, generalización y causalidad. Adaptar a cada algoritmo; no copiar estas limitaciones indiscriminadamente.
 - Lenguaje autónomo dirigido al estudiante. Eliminar títulos y frases editoriales como «ampliación académica», «desarrollo pedagógico y precisión técnica» o «a continuación se explica el fundamento técnico». Usar encabezados disciplinares. Evitar advertencias redundantes; conservar transparencia sobre datos sintéticos de forma breve cuando sea pertinente y tratar incertidumbre en limitaciones.
-- Navegación: al seleccionar regresión, desplazamiento a la ficha; botones de simple y múltiple juntos, de igual tamaño, con adaptación móvil. Estos cambios ya existen; el usuario confirmó el tamaño de botones. Generalizar navegación únicamente cuando se autorice; no revisar visualizaciones en esta etapa.
+- Navegación transversal obligatoria: al seleccionar cualquiera de las 14 opciones del mapa, mostrar su ficha y desplazar automáticamente la página al inicio del contenido teórico, respetando la preferencia de movimiento reducido. Mantener botones de acceso coherentes, con dimensiones iguales cuando existan varias opciones y adaptación móvil. No revisar visualizaciones ni laboratorios en esta etapa.
 
 ## 4. Protocolo de revisión de cada ficha
 1. Leer ficha vigente y documentación de cobertura de la fuente original.
@@ -59,6 +59,7 @@ La secuencia es una referencia adaptable, no una plantilla rígida. No inventar 
 - [ ] Limitaciones con diagnóstico específico.
 - [ ] Encabezados disciplinares y ausencia de comentarios editoriales.
 - [ ] Sin duplicaciones innecesarias ni cambios ajenos al alcance.
+- [ ] Al seleccionar la opción del mapa, se muestra la ficha correcta y la página se desplaza automáticamente a su inicio; comprobar también movimiento reducido y botones de acceso existentes. No acreditar validación visual sin prueba en navegador.
 - [ ] Trazabilidad, revisión de código y estado de despliegue registrados.
 - [ ] Aprobación explícita del responsable antes de pasar a otra ficha.
 
@@ -86,3 +87,6 @@ Referencias concretas: regresión lineal simple → múltiple → p predictores 
 
 ## 9. Registro de revisión: regresión logística
 Versión completa publicada en d78cabc (30 noviembre). Se añadió tabla sintética de ocho registros, distinguiendo coeficientes ilustrativos de entrenamiento real; se desarrollaron clasificación binaria, multinomial y ordinal con formalización, predicción, aprendizaje, supuestos y comparación de parámetros libres. Verificación numérica: sigmoide(1,4)=0,8021838886; Softmax(0,1,2)=(0,0900305732;0,2447284711;0,6652409558); ordinal con cortes 0 y 2 y puntuación 1,4=(0,1978161114;0,4478401948;0,3543436938). Sintaxis JS validada. Solo se modificó la ficha logística; visualizaciones y laboratorios diferidos. Cobertura contrastada con ficha previa; transcripción original no reabierta en esta revisión. Pendiente comprobación visual tras despliegue y aprobación del responsable.
+
+## 10. Navegación común obligatoria — 30 noviembre
+El responsable exige el mismo comportamiento de navegación en todas las fichas. Se elimina la condición exclusiva de regresión lineal del manejador de selección del mapa. Las 14 opciones comparten desplazamiento automático al inicio de #focus tras elegir la ficha. Prueba aislada del manejador: 14 opciones seleccionadas, 14 llamadas a scrollIntoView; sintaxis JS válida. Pendiente prueba visual en navegador tras despliegue. No se modifica contenido de otras fichas ni laboratorios.
