@@ -59,3 +59,6 @@
 ```
 
 Rúbrica provisional: fidelidad 20/20; mecanismo 20/20; interactividad 11.25/15; evolución 7.5/10; indicadores 10/10; integración matemática 7.5/10; calidad visual 2.5/5; interpretación 5/5; reproducibilidad 5/5. Total 88.75/100. Pendiente navegador real, reproducción/pausa, KaTeX y responsive. No certificado. No se modifica el simulador de referencia en esta etapa.
+
+## Regresión múltiple — implementación inicial
+Commit 826f9b61a9b59767d67d08da5e42df952b13867d. 101 estados de descenso de gradiente, tasa 0,2, 36 observaciones deterministas. MSE inicial 1,595736869136446; final 0,0014269194990634195; monotónico y finito. Coeficientes finales b=0,8068233054, w1=0,9936160860, w2=-0,1790789635. SVG proyectado con rotación horizontal, consulta y curva MSE. Pendiente navegador, Plotly, zoom, extensión a más predictores y homologación. No certificado.
