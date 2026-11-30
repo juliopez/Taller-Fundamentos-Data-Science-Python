@@ -1,0 +1,79 @@
+# Estándar de elaboración y revisión de fichas teóricas — ML Visual Lab
+
+Fecha: 30 de noviembre de 2026.
+Referencia: ficha de regresión lineal simple y múltiple, revisada iterativamente con el responsable del curso.
+Alcance: las 14 fichas del atlas. Este documento regula la teoría; no sustituye la rúbrica de los 21 laboratorios.
+
+## 1. Prioridad y autorización
+Completar primero las fichas teóricas. Diferir la revisión y modificación de visualizaciones, animaciones y laboratorios a una segunda etapa. Preservar los recursos existentes. No pasar a otra ficha sin autorización expresa del responsable. La referencia de regresión no implica certificación integral ni aprobación automática de las restantes. No cambiar la configuración de Pages.
+
+## 2. Estructura de referencia
+| Sección | Requisito |
+|---|---|
+| Caso de aplicación | Situación breve, concreta y comprensible; problema y datos suficientes. |
+| Pregunta y respuesta | Mostrar qué resuelve el modelo, con resultado verificable antes de tecnicismos. |
+| Definición y funcionamiento | Identificar paradigma, tipo de tarea, entradas, salida, objetivo, mecanismo y predicción. |
+| Extensiones o variantes | Introducirlas cuando exista una necesidad en el caso; explicar qué cambia y qué permanece. |
+| Formalización | Desarrollar ecuaciones centrales por etapas, con símbolos, índices, límites e interpretación. |
+| Conceptos clave | Definir vocabulario en el contexto del mismo caso. |
+| Características y funcionamiento del modelo | Profundizar con ejemplos calculados, decisiones y diferencias relevantes, sin duplicar párrafos. |
+| Fundamento matemático | Incluir fundamentos adicionales pertinentes; integrar con formalización si repetiría contenido. |
+| Parámetros y decisiones de modelado | Separar parámetros aprendidos, hiperparámetros y decisiones de diseño; explicar efectos. |
+| Limitaciones y cómo detectarlas | Explicar cuándo falla, por qué, cómo diagnosticar y, cuando corresponda, cómo mitigar. |
+| Acceso a experimentación | Mantener enlaces existentes; botones diferenciados para variantes cuando proceda. |
+
+La secuencia es una referencia adaptable, no una plantilla rígida. No inventar entrenamiento iterativo en algoritmos que no lo requieren. No forzar variantes, fórmulas o secciones vacías. Preservar todos los conceptos teóricos de la fuente original y su trazabilidad documental, sin referencias a la narración en la ficha.
+
+## 3. Criterios derivados de las correcciones de regresión
+- Un único caso conductor. En regresión: heladería, temperatura, ventas; ampliar con humedad u otros predictores sin cambiar de problema. Evitar mezclar viviendas, notas y helados.
+- Comenzar por el problema y su respuesta, no por una ecuación abstracta. En el ejemplo: seis pares (20,80), (22,105), (24,115), (26,145), (28,155), (30,180); a 27 °C se estiman 149,43 helados. Pendiente 68/7; intercepto -790/7; a 26 °C predicción 139,71 y residuo 5,29.
+- Narrativa progresiva: qué es, para qué sirve, cómo funciona, cómo se ajusta si corresponde y cómo predice. Diferenciar método de ajuste de modelo. En regresión, mínimos cuadrados analíticos y descenso de gradiente son alternativas para minimizar SSE/MSE.
+- Explicar las transiciones: una entrada y una salida (recta), dos entradas y una salida (plano), tres o más entradas (hiperplano). Explicar el número de parámetros y qué significa cada coeficiente.
+- Evitar repetir la definición antes y después de un subtítulo. Ordenar de lo simple a lo complejo. No introducir detalles de escalado, normalización o controles antes de explicar el mecanismo; reservar detalles específicos de implementación al laboratorio.
+- Fórmulas centrales en bloques KaTeX independientes, con explicación, símbolos, índices, límites de sumatorias, unidades e interpretación. Diferenciar ecuación del modelo, residuo, pérdida y optimización. Verificar aritmética y notación; distinguir error vertical de distancia perpendicular.
+- Conceptos clave aplicados al caso. No limitarse a un glosario genérico.
+- Parámetros e hiperparámetros: qué se aprende, qué se configura, cómo afecta el resultado y cuándo aplica. No confundir tasa de aprendizaje con coeficientes.
+- Limitaciones concretas y diagnóstico: linealidad/residuos, atípicos/influencia, extrapolación/rango, variables omitidas, multicolinealidad, generalización y causalidad. Adaptar a cada algoritmo; no copiar estas limitaciones indiscriminadamente.
+- Lenguaje autónomo dirigido al estudiante. Eliminar títulos y frases editoriales como «ampliación académica», «desarrollo pedagógico y precisión técnica» o «a continuación se explica el fundamento técnico». Usar encabezados disciplinares. Evitar advertencias redundantes; conservar transparencia sobre datos sintéticos de forma breve cuando sea pertinente y tratar incertidumbre en limitaciones.
+- Navegación: al seleccionar regresión, desplazamiento a la ficha; botones de simple y múltiple juntos, de igual tamaño, con adaptación móvil. Estos cambios ya existen; el usuario confirmó el tamaño de botones. Generalizar navegación únicamente cuando se autorice; no revisar visualizaciones en esta etapa.
+
+## 4. Protocolo de revisión de cada ficha
+1. Leer ficha vigente y documentación de cobertura de la fuente original.
+2. Inventariar conceptos obligatorios y detectar omisiones, errores, redundancias y saltos narrativos.
+3. Proponer caso conductor, pregunta y respuesta, y estructura adaptada al algoritmo.
+4. Desarrollar teoría con precisión y comprobar ejemplos numéricos independientemente.
+5. Revisar coherencia del caso, títulos, fórmulas, parámetros, limitaciones y cobertura.
+6. Presentar propuesta al responsable; incorporar cambios autorizados sin alterar otras fichas ni laboratorios.
+7. Registrar commit, cambios, verificaciones y pendientes; compartir URL pública. Esperar despliegue antes de atribuir problemas a código.
+8. No avanzar hasta autorización expresa.
+
+## 5. Lista de comprobación antes de solicitar aprobación
+- [ ] Cobertura de todos los conceptos originales, sin omisiones.
+- [ ] Caso breve, pregunta y respuesta comprobable.
+- [ ] Definición del paradigma, tarea, entradas y salida.
+- [ ] Mecanismo explicado con secuencia natural y variantes pertinentes.
+- [ ] Ejemplos coherentes con el caso y cálculos verificados.
+- [ ] Ecuaciones centrales separadas y símbolos definidos.
+- [ ] Parámetros, hiperparámetros y decisiones diferenciados.
+- [ ] Limitaciones con diagnóstico específico.
+- [ ] Encabezados disciplinares y ausencia de comentarios editoriales.
+- [ ] Sin duplicaciones innecesarias ni cambios ajenos al alcance.
+- [ ] Trazabilidad, revisión de código y estado de despliegue registrados.
+- [ ] Aprobación explícita del responsable antes de pasar a otra ficha.
+
+## 6. Estado de referencia y pendientes
+La ficha de regresión fue revisada en sucesivas iteraciones: caso, conceptos, parámetros, limitaciones, narrativa simple/múltiple, formalización, encabezados, navegación y botones. La inspección del HTML vigente confirma esas modificaciones. Persisten posibles redundancias entre «Formalización» y «Fundamento matemático» y entre explicaciones de residuos; no se modifican sin revisión autorizada. La ficha no declara explícitamente el origen sintético de los seis pares tras retirar una advertencia extensa; conviene resolverlo con una indicación breve en una revisión futura. No se ha realizado una auditoría integral de cobertura ni renderización de todas las fórmulas en navegador en esta etapa.
+
+Pendientes diferidos: coherencia de datos teoría/laboratorio, Plotly y zoom, más predictores, auditoría de visualizaciones y laboratorios, pruebas reales y certificación v2.0. No se consideran cerrados por completar la teoría.
+
+## 7. Historial y referencias
+- 62b3379: definición narrativa.
+- 826f9b6: ampliación múltiple y laboratorio (trabajo experimental diferido).
+- 6e352a4: limpieza editorial y botones.
+- 46f0063: desplazamiento a ficha.
+- 8bf3adf: transición simple/múltiple.
+- 52ebb15: formalización en cinco apartados.
+- eb3e9cb: encabezado disciplinar.
+- 437abb9: dimensiones de botones, confirmadas posteriormente por el usuario.
+
+Documentos relacionados: [Estándar de laboratorios](ESTANDAR_CALIDAD_LABORATORIOS.md), [Plan de homologación](PLAN_HOMOLOGACION_V20.md), [Auditoría del bloque 1](AUDITORIA_BLOQUE_1.md).
