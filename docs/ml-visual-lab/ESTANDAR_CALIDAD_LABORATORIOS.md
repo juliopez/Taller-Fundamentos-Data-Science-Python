@@ -50,3 +50,6 @@ Escala por criterio: 0/25/50/75/100% del máximo, según evidencia ausente/parci
 | Hiperparámetros | Rendimiento y generalización |
 
 Estado inicial: 0/21 certificados bajo este estándar. La referencia no queda exenta. Las brechas son hipótesis de revisión derivadas del código, no resultados de auditoría visual.
+
+## Ampliación aprobada 30 noviembre
+Caso realista breve con datos identificados como sintéticos, pregunta y respuesta verificable, definición narrativa, conceptos coherentes con el caso, parámetros e hiperparámetros diferenciados, limitaciones y diagnóstico. Vincular teoría con laboratorio y explicar dimensionalidad. En 3D exigir aprendizaje efectivo cuando corresponda, residuos, métricas, cámara y alternativa accesible.
