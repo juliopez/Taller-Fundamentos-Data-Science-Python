@@ -32,8 +32,19 @@ const byText='\\b(?:19\\d{2}|20\\d{2}|semestre|calendario|enero|febrero|marzo|ab
    const take=async n=>{if(shots&&[390,1440].includes(w))await p.screenshot({path:path.join(shots,w+'-'+n+'.png'),animations:'disabled'})};
    await p.goto(url);await p.locator('.hero').waitFor();await content();await take('inicio');
    await p.locator('.skip').focus();await p.keyboard.press('Enter');assert.equal(await p.evaluate(()=>document.activeElement.id),'contenido');
-   await p.getByRole('link',{name:'Empezar el Taller →'}).press('Enter');await p.waitForFunction(()=>location.hash==='#ruta'&&document.querySelectorAll('.step').length===6);
-   await content();await take('ruta');
+   await p.getByRole('link',{name:'Empezar con Python →'}).press('Enter');
+   await p.waitForURL('**/#modulo/1');
+   await p.getByRole('heading',{name:'Qué vas a aprender'}).waitFor();
+   const complete=p.getByRole('button',{name:'Marcar como completado'});
+   await complete.press('Enter');assert.equal(await complete.getAttribute('aria-pressed'),'true');
+   await p.reload();
+   await p.waitForFunction(()=>document.querySelector('.complete-module')?.getAttribute('aria-pressed')==='true');
+   await p.goto(url+'#inicio');
+   await p.getByRole('link',{name:'Continuar con el módulo 2 →'}).waitFor();
+   await p.getByRole('link',{name:'Ver los seis módulos'}).press('Enter');await p.waitForFunction(()=>location.hash==='#ruta'&&document.querySelectorAll('.step').length===6);
+   await content();await p.getByText('1 de 6 módulos completados').waitFor();
+   assert.equal(await p.evaluate(()=>document.activeElement.tagName),'H1');
+   await p.mouse.click(3,3);await take('ruta');
    for(let i=1;i<=6;i++){
     await p.goto(url+'#modulo/'+i);await main.getByText('Qué vas a aprender').waitFor();await content();
     assert((await p.locator('.resource').count())>=3);
@@ -45,9 +56,22 @@ const byText='\\b(?:19\\d{2}|20\\d{2}|semestre|calendario|enero|febrero|marzo|ab
    await p.locator('#consulta').fill('vision');
    await p.waitForFunction(()=>[...document.querySelectorAll('.resource h2')].some(e=>e.textContent.includes('Visión')));
    await p.locator('#tipo').selectOption('Presentación');assert.equal(await p.locator('.resource').count(),1);
+   await p.locator('#tema').selectOption('5');assert.equal(await p.locator('.resource').count(),1);
+   await p.getByRole('link',{name:'Ver PDF',exact:true}).click();
+   await p.getByRole('link',{name:'Volver a la biblioteca'}).click();
+   assert.equal(await p.locator('#consulta').inputValue(),'vision');
+   assert.equal(await p.locator('#tipo').inputValue(),'Presentación');
+   assert.equal(await p.locator('#tema').inputValue(),'5');
    await p.getByRole('button',{name:'Limpiar filtros'}).click();await p.waitForFunction(()=>document.querySelectorAll('.resource').length===28);
+   assert.equal(await p.evaluate(()=>document.activeElement.id),'consulta');
    await p.locator('#consulta').fill('ningunresultado123');await p.locator('.empty').waitFor();
-   await p.goto(url+'#proyecto');await main.getByRole('heading',{name:'Proyecto integrador',exact:true}).waitFor();await content();await take('proyecto');
+   await p.getByRole('button',{name:'Ver todos los recursos'}).click();
+   await p.waitForFunction(()=>document.querySelectorAll('.resource').length===28);
+   await p.goto(url+'#modulo/1');await p.getByRole('link',{name:'Ver PDF',exact:true}).first().click();
+   await p.getByRole('link',{name:'Volver al módulo'}).click();await p.waitForURL('**/#modulo/1');
+   await p.getByRole('button',{name:'Marcar como completado'}).click();
+   assert.equal(await p.getByRole('button',{name:'Marcar como completado'}).getAttribute('aria-pressed'),'false');
+   await p.goto(url+'#proyecto');await main.getByRole('heading',{name:'Proyecto integrador',exact:true,level:1}).waitFor();await content();await take('proyecto');
    assert((await p.getByRole('link',{name:'Descargar CSV'}).count())>0);
    await p.goto(url+'#autor');await main.getByRole('link',{name:'Citación oficial (DOI) ↗'}).waitFor();await content();
    if([390,1440].includes(w)){
