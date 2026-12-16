@@ -1,4 +1,5 @@
 theme: jekyll-theme-cayman
-title: Recursos abiertos de Data Science y Machine Learning
-description: Notebooks, presentaciones, datasets, simuladores y proyectos educativos de acceso abierto
+title: Fundamentos de Data Science con Python
+description: Taller abierto de Python, análisis de datos, primeros modelos y un proyecto integrador
 show_downloads: false
+lang: es
