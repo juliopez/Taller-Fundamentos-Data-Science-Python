@@ -27,7 +27,7 @@ title: Rutas de aprendizaje
 
 <div class="portal-steps"><div class="portal-step"><strong>1. Redes neuronales</strong><p>Entradas, capas, activaciones, entrenamiento y clasificación multiclase.</p></div><div class="portal-step"><strong>2. Imágenes y CNN</strong><p>Prepara imágenes, entrena una CNN y evalúa su generalización.</p></div><div class="portal-step"><strong>3. Optimización y despliegue</strong><p>Explora transfer learning, ONNX y una aplicación de inferencia.</p></div></div>
 
-**Materiales para comenzar:** [guía de los diez notebooks](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/03_Notebooks/README.md) · [datasets y diccionarios](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/02_Datasets/README.md) · [laboratorio interactivo](laboratorio.html).
+**Materiales para comenzar:** [guía de los diez notebooks](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/03_Notebooks/README.md) · [datasets y diccionarios](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/02_Datasets/README.md) · [laboratorio interactivo](laboratorio.html).
 
 **Comprueba tu avance:** ¿puedes justificar la separación de datos, comparar métricas de entrenamiento y validación, explicar el sobreajuste y probar tu modelo con imágenes nuevas?
 

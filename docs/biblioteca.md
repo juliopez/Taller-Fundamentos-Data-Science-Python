@@ -12,23 +12,23 @@ title: Biblioteca de recursos
 ## Notebooks · Aprender haciendo
 
 - **Python y análisis de datos:** [notebooks de introducción y EDA](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/tree/main/03_Notebooks) — programación, exploración y primeros modelos.
-- **Machine Learning y Deep Learning:** [guía de diez notebooks](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/03_Notebooks/README.md) — desde nivelación y redes neuronales hasta CNN, ONNX y despliegue.
+- **Machine Learning y Deep Learning:** [guía de diez notebooks](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/03_Notebooks/README.md) — desde nivelación y redes neuronales hasta CNN, ONNX y despliegue.
 
 **Cómo utilizarlos:** abre el notebook en Colab, ejecuta las celdas en orden, modifica un parámetro a la vez y registra qué cambia.
 
 ## Datasets · Practicar con evidencia
 
 - [Datos tabulares para fundamentos de Data Science](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/tree/main/02_Datasets).
-- [Catálogo documentado de datasets para Machine Learning](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/02_Datasets/README.md).
-- [Imágenes de piedra, papel o tijeras y guía de uso](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/02_Datasets/dataset_cnn/README.md).
+- [Catálogo documentado de datasets para Machine Learning](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/02_Datasets/README.md).
+- [Imágenes de piedra, papel o tijeras y guía de uso](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/02_Datasets/dataset_cnn/README.md).
 
 **Antes de comenzar:** revisa si los datos son sintéticos, qué representa cada variable y qué limitaciones tienen.
 
 ## Lecturas, métricas y presentaciones
 
-- [Métricas de evaluación de modelos](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/04_Recursos/README.md) — clasificación, regresión, sobreajuste y subajuste.
+- [Métricas de evaluación de modelos](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/04_Recursos/README.md) — clasificación, regresión, sobreajuste y subajuste.
 - [Presentaciones de fundamentos de Data Science](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/tree/main/01_Presentaciones).
-- [Presentaciones de Machine Learning y Deep Learning](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/tree/main/Machine_Learning_2026/01_Presentaciones).
+- [Presentaciones de Machine Learning y Deep Learning](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/tree/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/01_Presentaciones).
 
 ## Aplicaciones y experimentos
 

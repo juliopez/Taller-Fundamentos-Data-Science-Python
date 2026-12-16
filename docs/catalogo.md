@@ -18,10 +18,10 @@ Este índice reúne **materiales educativos abiertos** identificados en el repos
 
 ## Comienza aquí: guías para aprender de forma autónoma
 
-- [**Ruta de notebooks de Machine Learning**](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/03_Notebooks/README.md): itinerarios según tu experiencia y enlaces para abrir los notebooks en Google Colab.
-- [**Catálogo de datasets**](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/02_Datasets/README.md): archivos, diccionarios de datos y recomendaciones de uso.
-- [**Recursos de consulta**](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/04_Recursos/README.md): métricas, sobreajuste y subajuste.
-- [**Guía del dataset para la primera CNN**](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/02_Datasets/dataset_cnn/README.md): preparación de imágenes y carga en Colab.
+- [**Ruta de notebooks de Machine Learning**](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/03_Notebooks/README.md): itinerarios según tu experiencia y enlaces para abrir los notebooks en Google Colab.
+- [**Catálogo de datasets**](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/02_Datasets/README.md): archivos, diccionarios de datos y recomendaciones de uso.
+- [**Recursos de consulta**](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/04_Recursos/README.md): métricas, sobreajuste y subajuste.
+- [**Guía del dataset para la primera CNN**](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/02_Datasets/dataset_cnn/README.md): preparación de imágenes y carga en Colab.
 
 Los listados siguientes son un **inventario documental** y pueden conservar identificadores históricos en los nombres de archivo.
 
@@ -29,90 +29,90 @@ Los listados siguientes son un **inventario documental** y pueden conservar iden
 
 ### Documentación de origen (archivos históricos)
 
-- [README.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/00_Documentacion/README.md)
-- [Semana_02.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/00_Documentacion/Semana_02.md)
-- [Semana_03.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/00_Documentacion/Semana_03.md)
-- [Semana_04.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/00_Documentacion/Semana_04.md)
-- [Semana_05.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/00_Documentacion/Semana_05.md)
-- [Semana_06.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/00_Documentacion/Semana_06.md)
-- [Semana_07.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/00_Documentacion/Semana_07.md)
-- [Semana_08.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/00_Documentacion/Semana_08.md)
-- [Semana_09.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/00_Documentacion/Semana_09.md)
-- [Semana_10.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/00_Documentacion/Semana_10.md)
-- [Semana_11.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/00_Documentacion/Semana_11.md)
-- [Semana_12.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/00_Documentacion/Semana_12.md)
-- [Semana_13.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/00_Documentacion/Semana_13.md)
-- [Semana_14.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/00_Documentacion/Semana_14.md)
-- [Semana_15.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/00_Documentacion/Semana_15.md)
-- [Semana_16.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/00_Documentacion/Semana_16.md)
-- [Semana_17.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/00_Documentacion/Semana_17.md)
-- [Semana_18.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/00_Documentacion/Semana_18.md)
+- [README.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/00_Documentacion/README.md)
+- [Semana_02.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/00_Documentacion/Semana_02.md)
+- [Semana_03.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/00_Documentacion/Semana_03.md)
+- [Semana_04.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/00_Documentacion/Semana_04.md)
+- [Semana_05.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/00_Documentacion/Semana_05.md)
+- [Semana_06.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/00_Documentacion/Semana_06.md)
+- [Semana_07.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/00_Documentacion/Semana_07.md)
+- [Semana_08.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/00_Documentacion/Semana_08.md)
+- [Semana_09.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/00_Documentacion/Semana_09.md)
+- [Semana_10.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/00_Documentacion/Semana_10.md)
+- [Semana_11.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/00_Documentacion/Semana_11.md)
+- [Semana_12.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/00_Documentacion/Semana_12.md)
+- [Semana_13.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/00_Documentacion/Semana_13.md)
+- [Semana_14.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/00_Documentacion/Semana_14.md)
+- [Semana_15.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/00_Documentacion/Semana_15.md)
+- [Semana_16.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/00_Documentacion/Semana_16.md)
+- [Semana_17.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/00_Documentacion/Semana_17.md)
+- [Semana_18.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/00_Documentacion/Semana_18.md)
 
 ### Presentaciones (nombres de archivo originales)
 
-- [README.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/01_Presentaciones/README.md)
-- [Semana_01.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/01_Presentaciones/Semana_01.pdf)
-- [Semana_02.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/01_Presentaciones/Semana_02.pdf)
-- [Semana_03.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/01_Presentaciones/Semana_03.pdf)
-- [Semana_04.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/01_Presentaciones/Semana_04.pdf)
-- [Semana_05.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/01_Presentaciones/Semana_05.pdf)
-- [Semana_06.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/01_Presentaciones/Semana_06.pdf)
-- [Semana_07.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/01_Presentaciones/Semana_07.pdf)
-- [Semana_08.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/01_Presentaciones/Semana_08.pdf)
-- [Semana_09.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/01_Presentaciones/Semana_09.pdf)
-- [Semana_10.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/01_Presentaciones/Semana_10.pdf)
-- [Semana_11.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/01_Presentaciones/Semana_11.pdf)
-- [Semana_12.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/01_Presentaciones/Semana_12.pdf)
-- [Semana_13.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/01_Presentaciones/Semana_13.pdf)
-- [Semana_14.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/01_Presentaciones/Semana_14.pdf)
-- [Semana_15.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/01_Presentaciones/Semana_15.pdf)
-- [Semana_16.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/01_Presentaciones/Semana_16.pdf)
-- [Semana_17.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/01_Presentaciones/Semana_17.pdf)
-- [Semana_18.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/01_Presentaciones/Semana_18.pdf)
+- [README.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/01_Presentaciones/README.md)
+- [Semana_01.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/01_Presentaciones/Semana_01.pdf)
+- [Semana_02.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/01_Presentaciones/Semana_02.pdf)
+- [Semana_03.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/01_Presentaciones/Semana_03.pdf)
+- [Semana_04.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/01_Presentaciones/Semana_04.pdf)
+- [Semana_05.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/01_Presentaciones/Semana_05.pdf)
+- [Semana_06.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/01_Presentaciones/Semana_06.pdf)
+- [Semana_07.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/01_Presentaciones/Semana_07.pdf)
+- [Semana_08.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/01_Presentaciones/Semana_08.pdf)
+- [Semana_09.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/01_Presentaciones/Semana_09.pdf)
+- [Semana_10.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/01_Presentaciones/Semana_10.pdf)
+- [Semana_11.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/01_Presentaciones/Semana_11.pdf)
+- [Semana_12.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/01_Presentaciones/Semana_12.pdf)
+- [Semana_13.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/01_Presentaciones/Semana_13.pdf)
+- [Semana_14.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/01_Presentaciones/Semana_14.pdf)
+- [Semana_15.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/01_Presentaciones/Semana_15.pdf)
+- [Semana_16.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/01_Presentaciones/Semana_16.pdf)
+- [Semana_17.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/01_Presentaciones/Semana_17.pdf)
+- [Semana_18.pdf](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/01_Presentaciones/Semana_18.pdf)
 
 ### Datasets
 
-- [01_Diccionaro_Datos_clientes_retail_video_limpieza.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/02_Datasets/01_Diccionaro_Datos_clientes_retail_video_limpieza.md)
-- [01_clientes_retail_video_limpieza.csv](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/02_Datasets/01_clientes_retail_video_limpieza.csv)
-- [02_Diccionario_Datos_Encuesta_Participacion_Opinion_Ciudadana_2026.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/02_Datasets/02_Diccionario_Datos_Encuesta_Participacion_Opinion_Ciudadana_2026.md)
-- [02_Encuesta_Participacion_Opinion_Ciudadana_2026.csv](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/02_Datasets/02_Encuesta_Participacion_Opinion_Ciudadana_2026.csv)
-- [03_Diccionario_Datos_Preferencia_Politica.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/02_Datasets/03_Diccionario_Datos_Preferencia_Politica.md)
-- [03_Preferencia_Politica_Sintetica.csv](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/02_Datasets/03_Preferencia_Politica_Sintetica.csv)
-- [README.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/02_Datasets/README.md)
-- [README.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/02_Datasets/dataset_cnn/README.md)
-- [dataset_cnn_paper.zip](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/02_Datasets/dataset_cnn/dataset_cnn_paper.zip)
-- [dataset_cnn_rock.zip](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/02_Datasets/dataset_cnn/dataset_cnn_rock.zip)
-- [dataset_cnn_scissors.zip](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/02_Datasets/dataset_cnn/dataset_cnn_scissors.zip)
+- [01_Diccionaro_Datos_clientes_retail_video_limpieza.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/02_Datasets/01_Diccionaro_Datos_clientes_retail_video_limpieza.md)
+- [01_clientes_retail_video_limpieza.csv](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/02_Datasets/01_clientes_retail_video_limpieza.csv)
+- [02_Diccionario_Datos_Encuesta_Participacion_Opinion_Ciudadana_2026.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/02_Datasets/02_Diccionario_Datos_Encuesta_Participacion_Opinion_Ciudadana_2026.md)
+- [02_Encuesta_Participacion_Opinion_Ciudadana_2026.csv](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/02_Datasets/02_Encuesta_Participacion_Opinion_Ciudadana_2026.csv)
+- [03_Diccionario_Datos_Preferencia_Politica.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/02_Datasets/03_Diccionario_Datos_Preferencia_Politica.md)
+- [03_Preferencia_Politica_Sintetica.csv](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/02_Datasets/03_Preferencia_Politica_Sintetica.csv)
+- [README.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/02_Datasets/README.md)
+- [README.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/02_Datasets/dataset_cnn/README.md)
+- [dataset_cnn_paper.zip](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/02_Datasets/dataset_cnn/dataset_cnn_paper.zip)
+- [dataset_cnn_rock.zip](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/02_Datasets/dataset_cnn/dataset_cnn_rock.zip)
+- [dataset_cnn_scissors.zip](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/02_Datasets/dataset_cnn/dataset_cnn_scissors.zip)
 
 ### Notebooks
 
-- [NB00_EDA_Automatico_ydata_profiling.ipynb](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/03_Notebooks/NB00_EDA_Automatico_ydata_profiling.ipynb)
-- [NB00_Nivelacion_Datos_Machine_Learning.ipynb](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/03_Notebooks/NB00_Nivelacion_Datos_Machine_Learning.ipynb)
-- [NB01_Introduccion_Redes_Neuronales.ipynb](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/03_Notebooks/NB01_Introduccion_Redes_Neuronales.ipynb)
-- [NB02_Ejercicio_Guiado_Clasificacion_Multiclase.ipynb](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/03_Notebooks/NB02_Ejercicio_Guiado_Clasificacion_Multiclase.ipynb)
-- [NB03_Preparacion_Gestion_Dataset_Imagenes.ipynb](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/03_Notebooks/NB03_Preparacion_Gestion_Dataset_Imagenes.ipynb)
-- [NB04_Introduccion_Practica_CNN.ipynb](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/03_Notebooks/NB04_Introduccion_Practica_CNN.ipynb)
-- [NB05_Construccion_Entrenamiento_CNN.ipynb](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/03_Notebooks/NB05_Construccion_Entrenamiento_CNN.ipynb)
-- [NB06_Transfer_Learning_Fine_Tuning_Evaluacion_CNN.ipynb](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/03_Notebooks/NB06_Transfer_Learning_Fine_Tuning_Evaluacion_CNN.ipynb)
-- [NB07_Optimizacion_Interoperabilidad_ONNX.ipynb](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/03_Notebooks/NB07_Optimizacion_Interoperabilidad_ONNX.ipynb)
-- [NB08_Aplicacion_Despliegue_Modelo.ipynb](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/03_Notebooks/NB08_Aplicacion_Despliegue_Modelo.ipynb)
-- [README.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/03_Notebooks/README.md)
+- [NB00_EDA_Automatico_ydata_profiling.ipynb](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/03_Notebooks/NB00_EDA_Automatico_ydata_profiling.ipynb)
+- [NB00_Nivelacion_Datos_Machine_Learning.ipynb](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/03_Notebooks/NB00_Nivelacion_Datos_Machine_Learning.ipynb)
+- [NB01_Introduccion_Redes_Neuronales.ipynb](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/03_Notebooks/NB01_Introduccion_Redes_Neuronales.ipynb)
+- [NB02_Ejercicio_Guiado_Clasificacion_Multiclase.ipynb](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/03_Notebooks/NB02_Ejercicio_Guiado_Clasificacion_Multiclase.ipynb)
+- [NB03_Preparacion_Gestion_Dataset_Imagenes.ipynb](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/03_Notebooks/NB03_Preparacion_Gestion_Dataset_Imagenes.ipynb)
+- [NB04_Introduccion_Practica_CNN.ipynb](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/03_Notebooks/NB04_Introduccion_Practica_CNN.ipynb)
+- [NB05_Construccion_Entrenamiento_CNN.ipynb](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/03_Notebooks/NB05_Construccion_Entrenamiento_CNN.ipynb)
+- [NB06_Transfer_Learning_Fine_Tuning_Evaluacion_CNN.ipynb](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/03_Notebooks/NB06_Transfer_Learning_Fine_Tuning_Evaluacion_CNN.ipynb)
+- [NB07_Optimizacion_Interoperabilidad_ONNX.ipynb](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/03_Notebooks/NB07_Optimizacion_Interoperabilidad_ONNX.ipynb)
+- [NB08_Aplicacion_Despliegue_Modelo.ipynb](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/03_Notebooks/NB08_Aplicacion_Despliegue_Modelo.ipynb)
+- [README.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/03_Notebooks/README.md)
 
 ### Recursos
 
-- [Metricas_Evaluacion_Modelos_Machine_Learning.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/04_Recursos/Metricas_Evaluacion_Modelos_Machine_Learning.md)
-- [overfitting.png](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/04_Recursos/overfitting.png)
-- [underfitting.png](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/04_Recursos/underfitting.png)
+- [Metricas_Evaluacion_Modelos_Machine_Learning.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/04_Recursos/Metricas_Evaluacion_Modelos_Machine_Learning.md)
+- [overfitting.png](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/04_Recursos/overfitting.png)
+- [underfitting.png](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/04_Recursos/underfitting.png)
 
 ### Tareas
 
-- [Tarea_01.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/05_Tareas/Tarea_01.md)
+- [Tarea_01.md](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/05_Tareas/Tarea_01.md)
 
 ### Simuladores (código fuente)
 
-- [Simulador_CNN.html](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/06_Simuladores/Simulador_CNN.html)
-- [Simulador_Laboratorio_Optimizacion_CNN.html](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/06_Simuladores/Simulador_Laboratorio_Optimizacion_CNN.html)
-- [Simulador_Redes_Neuronales.html](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/06_Simuladores/Simulador_Redes_Neuronales.html)
+- [Simulador_CNN.html](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/06_Simuladores/Simulador_CNN.html)
+- [Simulador_Laboratorio_Optimizacion_CNN.html](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/06_Simuladores/Simulador_Laboratorio_Optimizacion_CNN.html)
+- [Simulador_Redes_Neuronales.html](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/06_Simuladores/Simulador_Redes_Neuronales.html)
 
 ## Fundamentos de Data Science con Python
 

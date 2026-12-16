@@ -11,6 +11,8 @@ title: Machine Learning y Deep Learning
 
 # Machine Learning y Deep Learning
 
+**El material actualizado está en el [portal de Machine Learning](https://juliopez.github.io/Machine-Learning/).** Los enlaces de esta página conservan la documentación histórica del Taller.
+
 
 <p class="portal-lead">Avanza desde los fundamentos de clasificación y redes neuronales hasta construir una aplicación de clasificación de imágenes. Elige tu punto de partida y aprende a tu propio ritmo.</p>
 
@@ -28,7 +30,7 @@ Los simuladores son recursos de apoyo; el entrenamiento y la evaluación se real
 
 ## Notebooks en Google Colab
 
-Consulta la [**guía de los diez notebooks**](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/03_Notebooks/README.md), que explica por dónde comenzar según tus conocimientos y ofrece enlaces directos para ejecutarlos en Colab.
+Consulta la [**guía de los diez notebooks**](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/03_Notebooks/README.md), que explica por dónde comenzar según tus conocimientos y ofrece enlaces directos para ejecutarlos en Colab.
 
 ### Recorrido práctico para aprender CNN
 
@@ -41,20 +43,20 @@ Puedes utilizar los notebooks por separado. La numeración indica una progresió
 
 ## Datasets y guías de preparación
 
-Comienza por el [**catálogo de datasets y diccionarios de datos**](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/02_Datasets/README.md). Incluye conjuntos de datos tabulares, ejemplos sintéticos y el dataset de imágenes de piedra, papel o tijeras.
+Comienza por el [**catálogo de datasets y diccionarios de datos**](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/02_Datasets/README.md). Incluye conjuntos de datos tabulares, ejemplos sintéticos y el dataset de imágenes de piedra, papel o tijeras.
 
-- [Guía del dataset de imágenes para la primera CNN](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/02_Datasets/dataset_cnn/README.md)
-- [Ruta de notebooks con recomendaciones para aprender de forma autónoma](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/03_Notebooks/README.md)
+- [Guía del dataset de imágenes para la primera CNN](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/02_Datasets/dataset_cnn/README.md)
+- [Ruta de notebooks con recomendaciones para aprender de forma autónoma](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/03_Notebooks/README.md)
 
 ## Recursos de consulta
 
-La [**biblioteca de recursos complementarios**](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/Machine_Learning_2026/04_Recursos/README.md) reúne una guía de métricas para clasificación y regresión, así como ilustraciones para reconocer *overfitting* y *underfitting*.
+La [**biblioteca de recursos complementarios**](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/blob/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/04_Recursos/README.md) reúne una guía de métricas para clasificación y regresión, así como ilustraciones para reconocer *overfitting* y *underfitting*.
 
 ## Presentaciones y documentación de origen
 
-Las [presentaciones en PDF](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/tree/main/Machine_Learning_2026/01_Presentaciones) y las [guías históricas](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/tree/main/Machine_Learning_2026/00_Documentacion) conservan sus nombres de archivo originales, incluidos los identificadores de semana, para mantener sus enlaces. **Esos identificadores no establecen un calendario ni son requisitos para utilizar los recursos de forma autónoma.**
+Las [presentaciones en PDF](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/tree/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/01_Presentaciones) y las [guías históricas](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/tree/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/00_Documentacion) conservan sus nombres de archivo originales, incluidos los identificadores de semana, para mantener sus enlaces. **Esos identificadores no establecen un calendario ni son requisitos para utilizar los recursos de forma autónoma.**
 
-El [material de actividades](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/tree/main/Machine_Learning_2026/05_Tareas) se ofrece como práctica opcional; las referencias originales a evaluaciones pertenecen al contexto en que se creó ese material.
+El [material de actividades](https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python/tree/e73ec1c25f4fbcd0d39aeac2e3e5c75b36d45215/Machine_Learning_2026/05_Tareas) se ofrece como práctica opcional; las referencias originales a evaluaciones pertenecen al contexto en que se creó ese material.
 
 ---
 
