@@ -58,7 +58,7 @@ Al finalizar el taller, las y los participantes serán capaces de:
 2. Manipular y explorar datos utilizando **Python**, `pandas` y librerías asociadas.
 3. Implementar modelos básicos de **Machine Learning** (regresión y clasificación).
 4. Entender la lógica de las **redes neuronales MLP** y entrenar un modelo simple.
-5. Comprender el funcionamiento de las **redes neuronales convolucionales (CNN)** y aplicar **Transfer Learning** con modelos preentrenados (MobileNetV2, EfficientNetB0).
+5. Comprender las **redes neuronales convolucionales (CNN)** y distinguir la inferencia con MobileNetV2 de la adaptación de una red preentrenada.
 6. Analizar críticamente los riesgos, sesgos e implicancias éticas del uso de IA en educación.
 7. Desarrollar un **mini–proyecto integrador** de Ciencia de Datos aplicado a un problema real o educativo.
 
@@ -155,7 +155,7 @@ Notebooks base empleados durante las sesiones:
 - **Sesión 2:** Análisis Exploratorio de Datos (EDA) y visualización.  
 - **Sesión 3:** Modelos de Machine Learning clásicos.  
 - **Sesión 4:** Redes neuronales MLP con TensorFlow/Keras.  
-- **Sesión 5:** CNN, Transfer Learning (MobileNetV2, EfficientNetB0) y ética en IA.  
+- **Sesión 5:** práctica con MobileNetV2, evaluación crítica de resultados y extensión opcional con MNIST y lectura de EfficientNetB0.  
 - **Sesión 6:** Taller integrador y mini–proyecto de Ciencia de Datos.
 
 Cada notebook incluye instrucciones y comentarios en español.
@@ -168,7 +168,7 @@ Notebook con ejercicios prácticos para cada sesión del curso.
 ---
 
 ### **05_Imagenes/**
-Conjunto de imágenes para trabajar en Sesión 5 (CNN).
+Muestras para la práctica de inferencia de la sesión 5; no forman un conjunto etiquetado para entrenamiento.
 
 ---
 

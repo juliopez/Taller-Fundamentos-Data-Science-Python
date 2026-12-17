@@ -59,8 +59,8 @@ window.TALLER = {
         "Reflexionar sobre sesgos y límites con ejemplos concretos."
       ],
       "check": "¿Puedes explicar qué clases conoce el modelo y de dónde salen sus predicciones?",
-      "needs": "Para ejecutar el cuaderno, prepara imágenes para subir. El ejercicio desde cero requiere organizarlas en carpetas por clase.",
-      "note": "La guía de práctica contiene ejemplos para leer. Una capa de salida nueva no puede clasificar categorías propias sin entrenamiento."
+      "needs": "Abre la práctica principal en Colab y ejecútala con CPU. Los ejemplos están incluidos en el Taller y no tienes que subir archivos.",
+      "note": "Haz primero la práctica de MobileNetV2. La CNN con MNIST es opcional y EfficientNetB0 se presenta como arquitectura, sin ejecutar un clasificador no entrenado."
     },
     {
       "id": 6,
@@ -188,18 +188,17 @@ window.TALLER = {
       "id": "n5",
       "module": 5,
       "type": "Notebook",
-      "title": "Experimentar con imágenes",
-      "desc": "Usa un modelo preentrenado y explora una CNN sencilla.",
+      "title": "Práctica principal: MobileNetV2 y sus límites",
+      "desc": "Ejecuta cuatro imágenes del Taller y explica un acierto y un error. No necesitas subir archivos ni entrenar.",
       "path": "03_Notebooks/05_Sesion_05.ipynb"
     },
     {
       "id": "g5",
       "module": 5,
-      "type": "Guía",
-      "title": "Guía conceptual de CNN y EfficientNet",
-      "desc": "Guía de lectura con ejemplos de código, no un cuaderno listo para ejecutar.",
-      "path": "04_Ejercicios_Practicos/05_Sesion5_Guion_Practica.ipynb",
-      "colab": false
+      "type": "Notebook",
+      "title": "Extensión opcional: CNN con MNIST",
+      "desc": "Entrena y compara dos CNN pequeñas. Incluye una lectura sobre cómo se adaptaría EfficientNetB0.",
+      "path": "04_Ejercicios_Practicos/05_Sesion5_Guion_Practica.ipynb"
     },
     {
       "id": "p6",
@@ -262,7 +261,7 @@ window.TALLER = {
       "module": 5,
       "type": "Dataset",
       "title": "Imágenes para experimentar",
-      "desc": "Archivos de ejemplo. La CNN propia requiere organizarlos por clase.",
+      "desc": "Muestras para explorar las predicciones de MobileNetV2; no son un conjunto de entrenamiento etiquetado.",
       "path": "05_Imagenes/",
       "directory": true
     },
