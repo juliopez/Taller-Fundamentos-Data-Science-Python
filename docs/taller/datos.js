@@ -296,14 +296,6 @@ window.TALLER = {
       "title": "Criterios para revisar tu proyecto",
       "desc": "Usa la pauta como autoevaluación: datos, análisis, modelo y reflexión.",
       "path": "06_Actividad_Final/RUBRICA.md"
-    },
-    {
-      "id": "apuntes",
-      "module": 0,
-      "type": "Guía",
-      "title": "Apuntes de apoyo",
-      "desc": "Material de consulta; algunas ilustraciones del cuaderno requieren archivos que se cargan por separado.",
-      "path": "Apuntes_Clases.ipynb"
     }
   ]
 };

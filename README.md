@@ -1,10 +1,7 @@
 # Taller Fundamentos de Data Science con Python
 
-> El material especializado de Machine Learning se ha consolidado en [Machine-Learning](https://github.com/juliopez/Machine-Learning), con su propio [portal educativo](https://juliopez.github.io/Machine-Learning/). Este taller conserva sus materiales propios y su referencia DOI.
-
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18705759.svg)](https://doi.org/10.5281/zenodo.18705759)
 ![License](https://img.shields.io/badge/license-CC--BY%204.0-lightgrey)
-![Status](https://img.shields.io/badge/status-active%20development-green)
 
 ## Cómo citar este material
 

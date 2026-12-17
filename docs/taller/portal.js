@@ -75,7 +75,7 @@ function card(x,origin="biblioteca"){
  let buttons=[];
  if(path.endsWith('.pdf'))buttons=[button('Ver PDF','#leer/'+x.id+'/'+origin,'primary'),pdfDownload(x,'Descargar')];
  else if(path.endsWith('.ipynb')&&x.colab!==false&&x.type==='Notebook')buttons=[button('Abrir en Colab ↗',colab+enc(path),'primary'),button('Descargar',raw+enc(path))];
- else if(path.endsWith('.ipynb')&&x.colab!==false&&x.id!=='apuntes')buttons=[button('Abrir en Colab ↗',colab+enc(path),'primary'),button('Ver original ↗',source(x))];
+ else if(path.endsWith('.ipynb')&&x.colab!==false)buttons=[button('Abrir en Colab ↗',colab+enc(path),'primary'),button('Ver original ↗',source(x))];
  else if(x.directory)buttons=[button('Ver imágenes ↗',source(x),'primary')];
  else if(path.endsWith('.csv'))buttons=[button('Descargar CSV',raw+enc(path),'primary'),button('Ver archivo ↗',source(x))];
  else buttons=[button('Consultar original ↗',source(x),'primary')];
