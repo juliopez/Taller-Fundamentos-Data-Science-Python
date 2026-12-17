@@ -3,6 +3,8 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18705759.svg)](https://doi.org/10.5281/zenodo.18705759)
 [![Licencia del Taller: CC BY 4.0](https://img.shields.io/badge/licencia-CC--BY%204.0-lightgrey)](LICENSE)
 
+**[Abrir el portal del Taller](https://juliopez.github.io/Taller-Fundamentos-Data-Science-Python/)** · Recorre los módulos, consulta los PDF y abre los cuadernos en Colab.
+
 ## Cómo citar este material
 
 Si utilizas este material en investigación, docencia o desarrollo académico, por favor cita:
@@ -62,115 +64,30 @@ Al finalizar el taller, las y los participantes serán capaces de:
 - No se requiere experiencia previa en programación avanzada, pero sí disposición a trabajar con ejemplos prácticos en Python.
 
 ---
-## Flujo del curso
+## Ruta de aprendizaje
 
-## Flujo del curso
+| Módulo | Tema | Qué vas a hacer |
+|---|---|---|
+| 1 | [Python y tablas](https://juliopez.github.io/Taller-Fundamentos-Data-Science-Python/#modulo/1) | Carga archivos y trabaja con tablas en pandas. |
+| 2 | [Explorar y limpiar datos](https://juliopez.github.io/Taller-Fundamentos-Data-Science-Python/#modulo/2) | Detecta faltantes, duplicados y valores fuera de rango. Comprueba qué quedó pendiente tras la limpieza. |
+| 3 | [Primeros modelos](https://juliopez.github.io/Taller-Fundamentos-Data-Science-Python/#modulo/3) | Entrena y evalúa modelos de regresión y clasificación sin mezclar entrenamiento y prueba. |
+| 4 | [Redes neuronales](https://juliopez.github.io/Taller-Fundamentos-Data-Science-Python/#modulo/4) | Entrena una red multicapa y aprende a interpretar sus curvas. |
+| 5 | [Visión por computador y ética](https://juliopez.github.io/Taller-Fundamentos-Data-Science-Python/#modulo/5) | Clasifica imágenes con MobileNetV2 y analiza sus errores. CNN con MNIST es una extensión opcional. |
+| 6 | [Proyecto integrador](https://juliopez.github.io/Taller-Fundamentos-Data-Science-Python/#modulo/6) | Predice la aprobación con una MLP sobre datos STEM ficticios. Nota final y riesgo simulado de deserción quedan como extensiones opcionales. |
 
-```mermaid
-flowchart TD
-A[Introducción a Data Science] --> B[Python para análisis de datos]
-B --> C[Manipulación de datos con Pandas]
-C --> D[Visualización de datos]
-D --> E[Introducción a Machine Learning]
-E --> F[Entrenamiento de modelos]
-F --> G[Evaluación de modelos]
-G --> H[Actividad final del taller]
-```
+## Estructura del repositorio
 
-## Estructura de carpetas del repositorio
+| Carpeta | Contenido |
+|---|---|
+| [`00_Documentacion/`](00_Documentacion/) | Descriptor del Taller. |
+| [`01_Presentaciones/`](01_Presentaciones/) | Presentaciones en PDF. |
+| [`02_Datasets/`](02_Datasets/) | Archivos CSV de práctica. |
+| [`03_Notebooks/`](03_Notebooks/) | Cuadernos de las primeras cinco sesiones. |
+| [`04_Ejercicios_Practicos/`](04_Ejercicios_Practicos/) | Guías y cuadernos complementarios. |
+| [`05_Imagenes/`](05_Imagenes/) | Muestras para la práctica de visión por computador. |
+| [`06_Actividad_Final/`](06_Actividad_Final/) | Guía, plantilla y rúbrica del proyecto integrador. |
+| [`docs/`](docs/) | Archivos del portal público. |
 
-```text
-Taller-Fundamentos-Data-Science-Python/
-│
-├── README.md
-├── LICENSE
-│
-├── 00_Documentacion/
-│   └── Descriptor-Taller.pdf
-├── 01_Presentaciones/
-│   ├── Sesion1_Introduccion_Python.pdf
-│   ├── Sesion2_EDA.pdf
-│   ├── Sesion3_ML.pdf
-│   ├── Sesion4_DL.pdf
-│   ├── Sesion5_CNN.pdf
-│   └── Sesion6_Proyecto-Final.pdf
-│
-├── 02_Datasets/
-│   ├── datos_estudiantes_200.csv
-│   ├── datos_estudiantes_200_eda.csv
-│   ├── datos_estudiantes_practica.csv
-│   ├── datos_taller_integrador_STEM.csv
-│   ├── Ejemplo1.csv
-│   └── Ejemplo2.csv
-│
-├── 03_Notebooks/
-│   ├── 01_Sesion_01.ipynb
-│   ├── 02_Sesion_02.ipynb
-│   ├── 03_Sesion_03.ipynb
-│   ├── 04_Sesion_04.ipynb
-│   └── 05_Sesion_05.ipynb
-│
-├── 04_Ejercicios_Practicos/
-│   ├── 01_Sesion1_Guion_Practica.ipynb
-│   ├── 02_Sesion2_Guion_Practica.ipynb
-│   ├── 03_Sesion3_Guion_Practica.ipynb
-│   ├── 04_Sesion4_Guion_Practica.ipynb
-│   └── 05_Sesion5_Guion_Practica.ipynb
-│
-├── 05_Imagenes/
-│   └── Set Imágenes para Clasificación
-│
-└── 06_Actividad_Final/
-    ├── README.md
-    ├── Taller_Integrador_STEM_PLANTILLA.ipynb
-    └── RUBRICA.md
-```
----
-## Descripción de cada carpeta
-
-### **01_Presentaciones/**
-Presentaciones de cada sesión en formato **PDF**, pensadas para consulta posterior al taller.
-
----
-
-### **02_Datasets/**
-Conjuntos de datos de ejemplo utilizados en las actividades prácticas.  
-Incluye solo datos **anonimizados o sintéticos**, aptos para uso docente.
-
----
-
-### **03_Notebooks/**
-Notebooks base empleados durante las sesiones:
-
-- **Sesión 1:** Introducción a Python y manipulación básica de datos.  
-- **Sesión 2:** Análisis Exploratorio de Datos (EDA) y visualización.  
-- **Sesión 3:** Modelos de Machine Learning clásicos.  
-- **Sesión 4:** Redes neuronales MLP con TensorFlow/Keras.  
-- **Sesión 5:** práctica con MobileNetV2, evaluación crítica de resultados y extensión opcional con MNIST y lectura de EfficientNetB0.  
-- **Sesión 6:** Taller integrador y mini–proyecto de Ciencia de Datos.
-
-Cada notebook incluye instrucciones y comentarios en español.
-
----
-
-### **04_Ejercicios_Practicos/**
-Notebook con ejercicios prácticos para cada sesión del curso.
-
----
-
-### **05_Imagenes/**
-Muestras para la práctica de inferencia de la sesión 5; no forman un conjunto etiquetado para entrenamiento.
-
----
-
-### **06_Actividad_Final/**
-Material asociado al taller integrador:
-
-- Diccionario de datos.  
-- Notebook plantilla para el proyecto.  
-- Rúbrica o criterios de evaluación.
-
----
 ## Cómo usar este repositorio
 
 ### 1. Clonar o descargar el repositorio
