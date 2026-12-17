@@ -124,9 +124,9 @@ function current(step){
 }
 function project(){
  const stages=[
-  ['01','Plantea tu pregunta','Elige qué quieres predecir y por qué importa. El material admite comparar nota final, aprobación o riesgo de deserción. La plantilla parte de aprobación.'],
+  ['01','Predice la aprobación','Formula una pregunta sobre la aprobación. La ruta principal usa la variable aprueba; la nota final y el riesgo simulado de deserción son extensiones opcionales sin plantilla propia.'],
   ['02','Explora y prepara','Usa el diccionario para entender las variables. Documenta faltantes, inconsistencias y decisiones de limpieza.'],
-  ['03','Construye y evalúa','Prueba una MLP y justifica las métricas. Ajusta el preprocesamiento solo con entrenamiento y reserva la prueba para el cierre.'],
+  ['03','Construye y evalúa','Entrena una MLP de clasificación binaria. No uses la nota final como entrada; ajusta el preprocesamiento solo con entrenamiento. Usa validación para elegir y reserva la prueba para el cierre.'],
   ['04','Comunica y reflexiona','Entrega un cuaderno que alguien más pueda seguir. Explica qué resultados obtuviste y cómo podrían influir sesgos o errores.']
  ];
  main.innerHTML=intro('Proyecto','Proyecto integrador','Aplica el recorrido completo a un caso educativo ficticio. La meta es justificar el análisis, no solo entrenar un modelo.')+

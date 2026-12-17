@@ -67,12 +67,12 @@ window.TALLER = {
       "title": "Proyecto integrador",
       "desc": "Lleva el proceso completo a un caso educativo con datos ficticios: pregunta, limpieza, análisis, modelo y reflexión.",
       "goals": [
-        "Definir una pregunta y seleccionar un objetivo.",
+        "Formular una pregunta y predecir la aprobación con una MLP binaria.",
         "Documentar limpieza, exploración y evaluación.",
         "Comunicar resultados, límites y posibles sesgos."
       ],
       "check": "¿Otra persona puede repetir tu trabajo y entender qué muestran y qué no muestran los resultados?",
-      "needs": "Para usar la plantilla, sube el CSV del caso sobre aprendizaje STEM al cuaderno."
+      "needs": "Abre la plantilla en Colab: carga los datos ficticios STEM automáticamente y completa el análisis."
     }
   ],
   "resources": [
@@ -278,7 +278,7 @@ window.TALLER = {
       "module": 6,
       "type": "Notebook",
       "title": "Plantilla para el proyecto integrador",
-      "desc": "Punto de partida editable para explorar los datos y preparar un modelo. Incluye secciones por completar.",
+      "desc": "Punto de partida editable para predecir la aprobación. Incluye secciones por completar.",
       "path": "06_Actividad_Final/Taller_Integrador_STEM_PLANTILLA.ipynb"
     },
     {
@@ -286,7 +286,7 @@ window.TALLER = {
       "module": 6,
       "type": "Guía",
       "title": "Diccionario y orientaciones del caso STEM",
-      "desc": "Conoce las variables, la procedencia ficticia de los datos y las posibles preguntas.",
+      "desc": "Revisa el diccionario, la ruta principal de aprobación y las extensiones opcionales.",
       "path": "06_Actividad_Final/README.md"
     },
     {

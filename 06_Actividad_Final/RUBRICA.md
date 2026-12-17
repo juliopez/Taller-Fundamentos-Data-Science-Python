@@ -4,6 +4,8 @@
 Esta rúbrica evalúa el desempeño grupal en el taller integrador según cinco criterios esenciales:  
 limpieza de datos, EDA, preparación del modelo, implementación de la MLP y presentación/reflexión ética.
 
+Se evalúa la **ruta principal: clasificación binaria de `aprueba` con una MLP**. Las extensiones de nota final o riesgo simulado de deserción no reemplazan esta ruta ni agregan puntaje.
+
 ---
 
 ## Rúbrica
@@ -12,8 +14,8 @@ limpieza de datos, EDA, preparación del modelo, implementación de la MLP y pre
 |--------------|------------------------|--------------------|---------------------|---------------------------|
 | **1. Limpieza y preprocesamiento** | Identifica **todas** las inconsistencias (nulos, outliers, ruidos) y aplica correcciones **adecuadas y justificadas**. El dataset queda limpio y coherente. | Identifica y corrige la **mayoría** de los problemas, con justificación parcial. | Corrige solo algunos problemas evidentes; quedan inconsistencias. | No identifica problemas o realiza correcciones incorrectas. El dataset queda sin preparar. |
 | **2. EDA y visualizaciones** | EDA completo con visualizaciones **claras y bien interpretadas**. Identifica patrones y relaciones relevantes. | EDA adecuado, con visualizaciones correctas pero interpretaciones básicas. | EDA limitado; pocas visualizaciones y sin análisis profundo. | Visualizaciones mínimas o incorrectas. No hay interpretación. |
-| **3. Preparación del modelo (pipeline)** | Pipeline correctamente implementado (imputación, escalamiento, encoding). División train/test adecuada e integración correcta. | Pipeline mayormente correcto con leves omisiones. | Pipeline incompleto o mal estructurado. | Sin pipeline o con errores que impiden modelar. |
-| **4. Implementación y entrenamiento de la MLP (obligatoria)** | MLP bien estructurada, arquitectura adecuada, entrenamiento correcto, métricas y curvas incluidas, interpretación crítica. | MLP funcional, arquitectura aceptable, falta alguna curva o interpretación. | MLP simple, con errores en entrenamiento o arquitectura; interpretación mínima. | No implementa MLP o el modelo no funciona. |
+| **3. Preparación del modelo (pipeline)** | Entradas disponibles al predecir; excluye `id_estudiante`, `nota_final` y `riesgo_desercion`. Separa entrenamiento, validación y prueba; ajusta las transformaciones solo con entrenamiento. | Pipeline mayormente correcto con leves omisiones. | Pipeline incompleto o mal estructurado. | Sin pipeline o con errores que impiden modelar. |
+| **4. Implementación y entrenamiento de la MLP (obligatoria)** | MLP binaria funcional, con curvas de entrenamiento y validación. En prueba reservada presenta matriz de confusión, métricas por clase, un referente sencillo e interpreta los errores. | MLP funcional, arquitectura aceptable, falta alguna curva o interpretación. | MLP simple, con errores en entrenamiento o arquitectura; interpretación mínima. | No implementa MLP o el modelo no funciona. |
 | **5. Presentación y reflexión ética** | Presentación clara y bien estructurada. Conclusiones precisas y reflexión ética profunda sobre sesgos y riesgos. | Presentación clara, reflexión ética adecuada pero breve. | Presentación poco organizada. Reflexión ética superficial. | Presentación deficiente o inexistente. Sin reflexión ética. |
 
 ---
