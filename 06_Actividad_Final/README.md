@@ -79,7 +79,7 @@ Después de completar la ruta principal, puedes explorar la regresión de `nota_
 
 ## Consideraciones Éticas
 Este dataset es ficticio y no representa información real de estudiantes.  
-Se utiliza exclusivamente con fines académicos para promover análisis crítico y ético.
+Fue creado como ejemplo didáctico para promover el análisis crítico y ético; no permite validar decisiones sobre estudiantes reales.
 
 ---
 
@@ -92,6 +92,4 @@ Se utiliza exclusivamente con fines académicos para promover análisis crítico
 ---
 
 ## 📝 Licencia
-Uso académico y formativo libre dentro del marco del taller.  
-
-
+El dataset ficticio original se distribuye bajo [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](../LICENSE). Atribuye a Julio López Núñez al reutilizarlo.

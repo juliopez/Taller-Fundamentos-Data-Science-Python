@@ -1,7 +1,7 @@
 # Taller Fundamentos de Data Science con Python
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18705759.svg)](https://doi.org/10.5281/zenodo.18705759)
-![License](https://img.shields.io/badge/license-CC--BY%204.0-lightgrey)
+[![Licencia del Taller: CC BY 4.0](https://img.shields.io/badge/licencia-CC--BY%204.0-lightgrey)](LICENSE)
 
 ## Cómo citar este material
 
@@ -10,19 +10,13 @@ Si utilizas este material en investigación, docencia o desarrollo académico, p
 López-Núñez, J. *Taller Fundamentos de Data Science con Python*. Zenodo. Consulta el registro DOI para obtener la cita oficial.
 https://doi.org/10.5281/zenodo.18705759
 
-## Licencia
+## Licencia y recursos de terceros
 
-Este material se distribuye bajo licencia **Creative Commons Attribution 4.0 International (CC-BY 4.0)**.
+Los materiales originales del Taller (documentos, presentaciones, cuadernos, código propio y datos ficticios propios) se distribuyen bajo [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Consulta el [aviso de licencia](LICENSE) y la sección de citación para atribuir el material a Julio López Núñez.
 
-Esto permite:
+Los componentes, imágenes, marcas y demás recursos de terceros no quedan cubiertos por la licencia del Taller. Conserva sus créditos y consulta sus condiciones de reutilización. La presencia de un recurso en el repositorio no implica que su licencia se haya verificado.
 
-- usar
-- adaptar
-- redistribuir
-
-siempre que se otorgue atribución al autor original.
-
-https://creativecommons.org/licenses/by/4.0/
+[![Licencia de PDF.js: Apache 2.0](https://img.shields.io/badge/PDF.js-Apache%202.0-blue)](docs/taller/pdf/LICENSE) El visor PDF.js conserva su [licencia Apache 2.0](docs/taller/pdf/LICENSE).
 
 Repositorio oficial del taller **“Fundamentos de Data Science con Python”**, orientado a académicas/os y profesionales que desean incorporar herramientas de análisis de datos y modelos de IA en su práctica educativa.
 
@@ -214,21 +208,4 @@ Cada notebook contiene indicaciones, comentarios y pasos descritos en español p
 
 Para consultas o comentarios:  
 📩 julio.lopez-nunez@uni-konstanz.de
-
----
-
-## 📄 Licencia
-
-Este proyecto se distribuye bajo la siguiente licencia:
-
-- **MIT** (para el código)  
-- **Creative Commons BY-SA 4.0** (para documentos y presentaciones)
-
-Revisa el archivo `LICENSE` para más detalles.
-
----
-
-
-
-
 
