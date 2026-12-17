@@ -2,8 +2,9 @@
 (()=>{
 const {modules,resources}=window.TALLER;
 const repo='https://github.com/juliopez/Taller-Fundamentos-Data-Science-Python';
-const raw='https://raw.githubusercontent.com/juliopez/Taller-Fundamentos-Data-Science-Python/main/';
-const colab='https://colab.research.google.com/github/juliopez/Taller-Fundamentos-Data-Science-Python/blob/main/';
+const resourceRef=window.TALLER_PREVIEW_REF||'main';
+const raw='https://raw.githubusercontent.com/juliopez/Taller-Fundamentos-Data-Science-Python/'+resourceRef+'/';
+const colab='https://colab.research.google.com/github/juliopez/Taller-Fundamentos-Data-Science-Python/blob/'+resourceRef+'/';
 const doi='https://doi.org/10.5281/zenodo.18705759';
 const main=document.getElementById('contenido');
 const byId=new Map(resources.map(x=>[x.id,x]));
@@ -12,9 +13,9 @@ const topics=['Material de consulta',...modules.map(x=>x.title)];
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const enc=x=>x.split('/').map(encodeURIComponent).join('/');
 const norm=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-const source=x=>repo+(x.directory?'/tree/main/':'/blob/main/')+enc(x.path);
+const source=x=>repo+(x.directory?'/tree/':'/blob/')+resourceRef+'/'+enc(x.path);
 const button=(txt,url,classes='')=>'<a class="btn '+classes+'" href="'+esc(url)+'">'+esc(txt)+'</a>';
-let generation=0,pdfTask,objectUrl;
+let generation=0,pdfSession;
 const done=new Set();
 const storageKey='taller-ds-modulos';
 try{
@@ -54,10 +55,25 @@ function routePage(){
  main.innerHTML=intro('Ruta','Ruta de aprendizaje','Seis módulos para avanzar desde Python y el análisis exploratorio hasta un proyecto con datos.')+
  '<div class="route-start">'+progress()+(nextStep()?button(done.size?'Continuar →':'Empezar →','#modulo/'+nextStep().id,'primary'):button('Ir al proyecto →','#proyecto','primary'))+'</div>'+steps();
 }
+const pdfFiles=new Map();
+const embeddedPdf=id=>document.getElementById('pdf-data-'+id);
+const localPdf=x=>'taller/presentaciones/'+x.id+'.pdf';
+function pdfUrl(x){
+ const element=embeddedPdf(x.id);
+ if(!element)return localPdf(x);
+ if(!pdfFiles.has(x.id)){
+  const bytes=Uint8Array.from(atob(element.textContent),c=>c.charCodeAt(0));
+  pdfFiles.set(x.id,URL.createObjectURL(new Blob([bytes],{type:'application/pdf'})));
+ }
+ return pdfFiles.get(x.id);
+}
+function pdfDownload(x,label,primary=false){
+ return '<a class="btn'+(primary?' primary':'')+'" href="'+esc(pdfUrl(x))+'" download="'+esc(x.path.split('/').at(-1))+'">'+esc(label)+'</a>';
+}
 function card(x,origin="biblioteca"){
  const kind=topics[x.module],path=x.path,title=x.title.replace(/ · presentación$/i,'');
  let buttons=[];
- if(path.endsWith('.pdf'))buttons=[button('Ver PDF','#leer/'+x.id+'/'+origin,'primary'),button('Descargar',raw+enc(path))];
+ if(path.endsWith('.pdf'))buttons=[button('Ver PDF','#leer/'+x.id+'/'+origin,'primary'),pdfDownload(x,'Descargar')];
  else if(path.endsWith('.ipynb')&&x.colab!==false&&x.type==='Notebook')buttons=[button('Abrir en Colab ↗',colab+enc(path),'primary'),button('Descargar',raw+enc(path))];
  else if(path.endsWith('.ipynb')&&x.colab!==false&&x.id!=='apuntes')buttons=[button('Abrir en Colab ↗',colab+enc(path),'primary'),button('Ver original ↗',source(x))];
  else if(x.directory)buttons=[button('Ver imágenes ↗',source(x),'primary')];
@@ -128,8 +144,8 @@ function reader(id,origin){
   origin==='proyecto'&&x.module===6?['Proyecto','#proyecto']:['Biblioteca','#biblioteca'];
  main.innerHTML=intro(x.type,x.title,x.desc,'<a href="'+from[1]+'">'+from[0]+'</a> <span aria-hidden="true">/</span> ')+
  '<div class="actions">'+button(from[1]==='#biblioteca'?'← Volver a la biblioteca':from[1]==='#proyecto'?'← Volver al proyecto':'← Volver al módulo',from[1])+
- button('Descargar PDF',raw+enc(x.path),'primary')+button('Archivo original ↗',source(x))+'</div><div id="pdf"></div>';
- pdf(document.getElementById('pdf'),x.path,generation);return true;
+ pdfDownload(x,'Descargar PDF',true)+button('Abrir PDF en el navegador ↗',pdfUrl(x))+'</div><div id="pdf"></div>';
+ pdf(document.getElementById('pdf'),x,generation);return true;
 }
 const PDF_PARTS={modulo:2,worker:6};
 
@@ -147,17 +163,25 @@ async function loadPdfModules(){
  try{const lib=await import(blobs[0]);pdfWorkerUrl=blobs[1];return lib;}
  finally{URL.revokeObjectURL(blobs[0]);}
 }
-async function pdf(area,path,token){
- const url=raw+enc(path);
+async function pdf(area,x,token){
+ const url=pdfUrl(x),session={controller:new AbortController()};
+ pdfSession=session;
  area.className='pdfbox';
  area.innerHTML='<div class="pdfbar" role="group" aria-label="Páginas de la presentación"><button class="btn" id="pdf-back" disabled>← Anterior</button><span id="pdf-page">—</span><button class="btn" id="pdf-next" disabled>Siguiente →</button></div><p class="pdf-status" role="status">Cargando presentación…</p><figure><canvas hidden role="img" aria-label="Diapositiva de la presentación"></canvas></figure>';
  const st=area.querySelector('.pdf-status'),c=area.querySelector('canvas'),back=area.querySelector('#pdf-back'),next=area.querySelector('#pdf-next'),label=area.querySelector('#pdf-page');
- const timer=new Promise((_,reject)=>setTimeout(()=>reject(Error('Tiempo de espera del lector')),12000));
+ let timeout;
+ const timer=new Promise((_,reject)=>{timeout=setTimeout(()=>reject(Error('Tiempo de espera del lector')),12000);});
  try{
   pdfModule=pdfModule||loadPdfModules().catch(err=>{pdfModule=null;throw err});
-  const lib=await Promise.race([pdfModule,timer]);if(token!==generation)return;
+  const data=fetch(url,{signal:session.controller.signal}).then(res=>{
+   if(!res.ok)throw Error('PDF no disponible');
+   return res.arrayBuffer();
+  });
+  const [lib,bytes]=await Promise.race([Promise.all([pdfModule,data]),timer]);
+  if(token!==generation)return;
   lib.GlobalWorkerOptions.workerSrc=pdfWorkerUrl;
-  const task=lib.getDocument({url,isEvalSupported:false,disableFontFace:false,verbosity:0});pdfTask=task;
+  const task=lib.getDocument({data:bytes,isEvalSupported:false,disableFontFace:false,verbosity:0});
+  session.task=task;
   const doc=await Promise.race([task.promise,timer]);if(token!==generation)return;
   let i=1,busy=false;
   const render=async()=>{
@@ -173,23 +197,28 @@ async function pdf(area,path,token){
    }catch{if(token===generation)st.textContent='No pude mostrar la página. El PDF original sigue disponible.';}
    finally{busy=false;back.disabled=i<=1;next.disabled=i>=doc.numPages;}
   };
-  back.onclick=()=>{if(i>1&&!busy){i--;render()}};next.onclick=()=>{if(i<doc.numPages&&!busy){i++;render()}};await render();
+  const paint=()=>session.render=render();
+  back.onclick=()=>{if(i>1&&!busy){i--;paint()}};next.onclick=()=>{if(i<doc.numPages&&!busy){i++;paint()}};await paint();
  }catch{
   if(token!==generation)return;
   area.querySelector('.pdfbar').hidden=true;st.textContent='El lector no está disponible. Puedes abrir o descargar el PDF original.';
-  if(matchMedia('(min-width:800px)').matches && navigator.pdfViewerEnabled){
-   try{
-    const res=await fetch(url);if(!res.ok)throw Error();
-    const blob=new Blob([await res.arrayBuffer()],{type:'application/pdf'});if(token!==generation)return;
-    objectUrl=URL.createObjectURL(blob);const frame=document.createElement('iframe');frame.className='simframe';frame.title='Lector PDF del navegador';frame.src=objectUrl;area.append(frame);st.textContent='Vista con el lector PDF de tu navegador.';
-   }catch{}
+  if(navigator.pdfViewerEnabled){
+   const frame=document.createElement('iframe');frame.className='simframe';frame.title='Lector PDF del navegador';frame.src=url;area.append(frame);
   }
- }
+ }finally{clearTimeout(timeout);session.controller.abort();}
 }
 
 function route(initial=false){
- generation++;if(pdfTask){pdfTask.destroy().catch(()=>{});pdfTask=null;}
- if(objectUrl){URL.revokeObjectURL(objectUrl);objectUrl=null;}
+ generation++;
+ if(pdfSession){
+  const old=pdfSession;pdfSession=null;old.controller.abort();
+  if(old.task){
+   const settled=Promise.allSettled([old.task.promise,old.render]);
+   let disposeTimeout;
+   const deadline=new Promise(resolve=>{disposeTimeout=setTimeout(resolve,15000);});
+   Promise.race([settled,deadline]).then(()=>{clearTimeout(disposeTimeout);return old.task.destroy();}).catch(()=>{});
+  }
+ }
  const [key,val,origin]=location.hash.slice(1).split('/');
  let nav=key;
  if(key==='ruta')routePage();

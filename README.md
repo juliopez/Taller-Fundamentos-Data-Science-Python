@@ -1,6 +1,6 @@
 # Taller Fundamentos de Data Science con Python
 
-> El material especializado de Machine Learning se ha consolidado en [Machine-Learning](https://github.com/juliopez/Machine-Learning), con su propio [portal educativo](https://juliopez.github.io/Machine-Learning/). Este taller conserva sus materiales originales y su referencia DOI.
+> El material especializado de Machine Learning se ha consolidado en [Machine-Learning](https://github.com/juliopez/Machine-Learning), con su propio [portal educativo](https://juliopez.github.io/Machine-Learning/). Este taller conserva sus materiales propios y su referencia DOI.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18705759.svg)](https://doi.org/10.5281/zenodo.18705759)
 ![License](https://img.shields.io/badge/license-CC--BY%204.0-lightgrey)
@@ -10,7 +10,7 @@
 
 Si utilizas este material en investigación, docencia o desarrollo académico, por favor cita:
 
-López-Núñez, J. (2026). *Taller Fundamentos de Data Science con Python* (Versión 1.0.0). Zenodo.  
+López-Núñez, J. *Taller Fundamentos de Data Science con Python*. Zenodo. Consulta el registro DOI para obtener la cita oficial.
 https://doi.org/10.5281/zenodo.18705759
 
 ## Licencia
@@ -214,7 +214,6 @@ Cada notebook contiene indicaciones, comentarios y pasos descritos en español p
 
 **Autor:** Dr. Julio Lopez-Nunez  
 **Institución:** Universidad de las Américas - Chile  
-**Año:** 2025  
 
 Para consultas o comentarios:  
 📩 julio.lopez-nunez@uni-konstanz.de

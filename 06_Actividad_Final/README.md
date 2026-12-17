@@ -1,6 +1,6 @@
 # 📘 Dataset: datos_taller_integrador_STEM.csv
 **Versión:** 1.0  
-**Autor:** Dr. Julio López Nunez (Curso Fundamentos de Data Science con Python, UDLA-2025)  
+**Autor:** Dr. Julio López Nunez (Curso Fundamentos de Data Science con Python, UDLA)
 **Descripción:**  
 Este dataset ficticio contiene información académica, demográfica y conductual de 450 estudiantes inscritos en cursos STEM (matemáticas, física y estadística).  
 Su finalidad es servir como base para el **Taller Integrador de la Sesión 6**, donde los participantes aplicarán técnicas de preprocesamiento, EDA, visualización y modelado predictivo con MLP.
