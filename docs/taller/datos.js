@@ -35,7 +35,7 @@ window.TALLER = {
       ],
       "check": "¿Puedes explicar qué mide tu resultado y qué datos no vio el modelo durante el ajuste?",
       "needs": "Completa primero una exploración y limpieza sencilla.",
-      "note": "Al usar los cuadernos originales, separa entrenamiento y prueba antes de ajustar el escalado o la codificación. Así evitas usar información de la prueba al preparar el modelo."
+      "note": "En ambos cuadernos separas primero entrenamiento y prueba. El escalado y la codificación se ajustan solo con entrenamiento; la validación cruzada también deja la prueba fuera."
     },
     {
       "id": 4,
